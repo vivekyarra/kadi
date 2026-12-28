@@ -20,7 +20,7 @@ function dropzone(){const z=el('label','drop'),inp=el('input','',undefined,{type
 const tone=s=>/HOLD/.test(s)?'red':/PERSON/.test(s)?'amber':'green',word=s=>/HOLD/.test(s)?'Hold':/PERSON/.test(s)?'Check':/TEST COMPLETE/.test(s)?'Complete':'Test next';
 
 renderCheck=async function(){const list=(await api('/api/deliveries')).deliveries??[];if(selectedId){const d=await getDelivery();return result(d)}
- const root=el('div','home');root.append(dropzone());const demos=(await api('/api/demo').catch(()=>({demos:[]}))).demos??[];
+ const root=el('div','home');root.append(dropzone(),el('p','credit','Built on Patram 1.5 by BharatGen'));const demos=(await api('/api/demo').catch(()=>({demos:[]}))).demos??[];
  if(demos.length){const g=el('div','samples');for(const d of demos.slice(0,3)){const b=btn('',async()=>{try{await scan(await api('/api/demo/'+encodeURIComponent(d.id),{}))}catch(e){toast(e.message,true);render()}},'sample');b.dataset.demo=d.id;const v=el('span','sample-drum');v.innerHTML=DRUM;b.append(v,el('strong','',d.title));g.append(b)}root.append(el('h2','quiet-title','Samples'),g)}
  if(list.length){const g=el('div','recent');for(const d of list){const b=btn('',()=>{selectedId=scanning=d.id;route('check')},'recent-row');b.append(el('i','dot '+tone(d.status)),el('strong','',d.title),el('span','word '+tone(d.status),word(d.status)),el('small','',d.document_count+' papers'));g.append(b)}root.append(el('h2','quiet-title','Deliveries'),g)}
  return root};
