@@ -39,9 +39,14 @@ Answers were read by eye before the reader was run. The fixes were made using th
 
 ## Patram
 
-| Check | Result |
+| Patram 1.5, first run (small sample) | Result |
 |---|---|
-| Patram 1.5 | not run yet |
+| Values read exactly on 2 real certificates | 10 of 12. The 2 misses are product names where Patram kept the printed “U.S.P.” |
+| Still answered after we hid the value | 0 of 2 |
+| Answered a field that was never on the page | 0 of 2 |
+| Values read correctly on 4 scanned pages | 100% |
+| One full page, every field | 13.7 s on 2 x Tesla T4, float16 |
+| One proof question | 2.2 s |
 
 | Precision | Fields correct | Median s/page | Pages/min | Peak GPU memory |
 |---|---|---|---|---|

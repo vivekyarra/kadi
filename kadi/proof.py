@@ -124,7 +124,8 @@ def _font(size):
     for name in ("arial.ttf","Arial.ttf","DejaVuSans.ttf"):
         try:return ImageFont.truetype(name,max(8,size))
         except OSError:pass
-    return ImageFont.load_default()
+    try:return ImageFont.load_default(max(8,size))  # scalable font shipped with Pillow; the plain default is tiny
+    except (TypeError,OSError):return ImageFont.load_default()
 
 def _replace(img,rect,text):
     draw=ImageDraw.Draw(img);draw.rectangle(rect,fill="white")
@@ -253,7 +254,7 @@ def prove_field(key,field,images,*,artifact_dir=None,prefix="proof",reader=None)
                     if primary:state,value,receipt=_read_line(reader,img,key,loc["line_box"],pad)
                     else:
                         receipt=_adapt(reader,img,key,pixel_box(loc["line_box"],src.size,pad=pad));state,value=receipt.get("state"),receipt.get("text")
-                    seen[tag].append((state,[value or "",*(receipt or {}).get("options",[]),*([receipt.get("text") or ""] if listed else [])]))
+                    seen[tag].append((state,[value or "",*(receipt or {}).get("options",[]),*([receipt.get("text") or ""] if listed else [])],bool((receipt or {}).get("answered"))))
                     if tag not in reads:reads[tag]={"state":state,"value":value,"receipt":receipt}
                     if tag!="covered" and state=="READ" and any(same(v,{"original":literal,"control":literal,"swapped":replaced}[tag]) for v in seen[tag][-1][1]):
                         if pad==pads[0]:break  # already clear; the second margin is only for a doubtful look
@@ -263,30 +264,36 @@ def prove_field(key,field,images,*,artifact_dir=None,prefix="proof",reader=None)
                         if not any(same(v,want) for v in seen[tag][0][1]) and any(same(v,want) for v in seen[tag][-1][1]):
                             reads[tag]={"state":state,"value":value,"receipt":receipt,"best":True,"first_look":reads[tag]["value"]}
             if primary:
-                shows=lambda tag,test:any(st=="READ" and any(test(v) for v in vs) for st,vs in seen[tag])
+                shows=lambda tag,test:any(st=="READ" and any(test(v) for v in vs) for st,vs,_ in seen[tag])
                 original_ok &= shows("original",lambda v:same(v,literal))
                 control_ok &= shows("control",lambda v:same(v,literal))
                 # The new value must appear, and the old one must not survive at either margin.
                 swap_ok &= shows("swapped",lambda v:same(v,replaced) or _changed_to(v,replaced,literal,N,exact)) and not shows("swapped",lambda v:N(v)==N(literal))
                 # A model must say the value is gone. OCR cannot abstain and may return stray marks, so there
                 # the test is whether anything like the original answer survives.
-                def gone(st,vs):
-                    if st=="NOT_ON_PAGE":return True
+                # "Not on page" and a deliberate "unreadable" both mean the hidden value is no longer given.
+                # A failed or unparsed reply proves nothing.
+                def gone(st,vs,answered):
+                    if st=="NOT_ON_PAGE" or (st=="UNREADABLE" and answered):return True
                     if reader is not None:return False
                     return all(not N(v) or (N(literal) not in N(v) and _ratio(N(v),N(literal))<0.5 and not (listed and words.meaning(key,strip(v))==listed)) for v in vs)
-                cover_ok &= all(gone(st,vs) for st,vs in seen["covered"])
+                cover_ok &= all(gone(*x) for x in seen["covered"])
             else:
                 has=lambda v,want:N(want) in N(v) or _agrees(v,want,N,exact)
-                original_ok &= any(has(v,literal) for _,vs in seen["original"] for v in vs)
-                control_ok &= any(has(v,literal) for _,vs in seen["control"] for v in vs)
-                cover_ok &= all(N(literal) not in N(v) for _,vs in seen["covered"] for v in vs)
+                original_ok &= any(has(v,literal) for _,vs,_a in seen["original"] for v in vs)
+                control_ok &= any(has(v,literal) for _,vs,_a in seen["control"] for v in vs)
+                cover_ok &= all(N(literal) not in N(v) for _,vs,_a in seen["covered"] for v in vs)
                 was=N(replaced)
-                swap_ok &= any((was in N(v) and N(literal) not in N(v).replace(was,"",1)) or _changed_to(v,replaced,literal,N,exact) for _,vs in seen["swapped"] for v in vs)
+                swap_ok &= any((was in N(v) and N(literal) not in N(v).replace(was,"",1)) or _changed_to(v,replaced,literal,N,exact) for _,vs,_a in seen["swapped"] for v in vs)
             zb=loc.get("ink_box") or loc["box"]
             if not exact and "ink_box" not in loc:
                 step=0.9*(zb[2]-zb[0])/max(1,len(str(literal)))
                 zb=[max(loc["line_box"][0],zb[0]-step),zb[1],min(1,zb[2]+step),zb[3]]
-            z=src.crop(pixel_box(zb,src.size,pad=3))
+            area=pixel_box(zb,src.size,pad=3)
+            if page_model:
+                # A bare number has no name. Enlarge the whole printed row, so the model can tell which field it is.
+                a=pixel_box(loc["line_box"],src.size,pad=5);gap=int(0.6*(a[3]-a[1]));area=(0,max(0,a[1]-gap),src.width,min(src.height,a[3]+gap))
+            z=src.crop(area)
             z=z.resize((max(1,z.width*2),max(1,z.height*2)),Image.Resampling.LANCZOS)
             framed=Image.new("RGB",(z.width+24,z.height+24),"white");framed.paste(z,(12,12));z=framed
             zr=_adapt(reader,z,key,None)

@@ -5,7 +5,8 @@
 <p>Medicine ingredients pass through traders who may open, split and repack a drum. The certificate can be genuine while the drum is not the one it describes. In the 2025 Coldrif case, Reuters reported that a sealed 215 kg drum was repacked and 50 kg reached the syrup maker unsealed, through firms without drug licences. At least 24 children died. How contamination happened is not established. Small factories check these papers by hand, and existing tools mostly check the certificate itself.</p>
 <h2>What Kadi does</h2>
 <p>Kadi reads the whole delivery packet, rebuilds each hand-off from maker to factory, and names the link that breaks. It returns HOLD, NEEDS A PERSON, or CHAIN COMPLETE: now do the lab test. It never says "safe".</p>
-<h2>How Patram is used</h2>
+<h2>Patram 1.5 by BharatGen is at the centre</h2>
+<p>Delivery papers have no common layout: certificates, invoices, licences, seals and drum labels, often scanned. Kadi needs a model that understands them. Every later step starts from what Patram reads.</p>
 <ul><li><b>One call per page</b> returns every field, with <code>NOT_ON_PAGE</code> or <code>UNREADABLE</code> instead of a guess.</li>
 <li><b>Kadi Proof</b> asks Patram again about the same printed row after we hide the value, change it, enlarge it, or hide something unrelated. An answer that survives being hidden, or does not follow the change, is not accepted.</li>
 <li><b>Plain code decides.</b> Fifteen rules cover the original maker, batch changes, repacking, licences, quantities, DEG and EG results, seals, dates and grades.</li></ul>

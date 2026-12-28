@@ -31,7 +31,8 @@ def pages_of(pdf):
 
 def roster():
     """Held-out packets only (i%5>=2), break types in rotation, clean and broken alternating."""
-    test=[i for i in range(1000) if i%5>=2];broken={b:[] for b in BREAKS};clean=[]
+    # Packets 2 and 3 were looked at while fixing the proof step, so they are left out.
+    test=[i for i in range(1000) if i%5>=2 and i not in (2,3)];broken={b:[] for b in BREAKS};clean=[]
     for i in test:
         if i%2:broken[BREAKS[(i//2)%len(BREAKS)]].append(i)
         else:clean.append(i)

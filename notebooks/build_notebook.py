@@ -69,13 +69,13 @@ def pack():
     shutil.make_archive("/kaggle/working/patram_results","zip","/kaggle/working/patram");print("saved patram_results.zip")
 pack()'''
 REALC='''from pathlib import Path
-summary=run(patram,"/kaggle/working/patram",hours=1.2,max_packets=0,name="Patram 1.5 "+MAIN)
+summary=run(patram,"/kaggle/working/patram",hours=%s,max_packets=0,name="Patram 1.5 "+MAIN)
 print(json.dumps(summary.get("real_certificates"),indent=1,default=str))'''
 PRECISION='''table=[]
-for d in dict.fromkeys([MAIN,"int8","int4"]):
+for d in dict.fromkeys([MAIN,"int4"]):
     try:
         if d!=patram.config.dtype:patram.unload();patram=reader(d)
-        patram._cache.clear();table.append(precision_run(patram,work,packets=2))
+        patram._cache.clear();table.append(precision_run(patram,work,packets=1))
     except Exception as e:table.append({"precision":d,"error":type(e).__name__+": "+str(e)[:200]})
     print(table[-1]);json.dump(table,open("/kaggle/working/patram/precision.json","w"),indent=1)
 patram.unload();patram=reader(MAIN);pack()'''
@@ -91,7 +91,7 @@ def build(mode,hours):
         cell("code",SETUP),cell("markdown","The Kadi source, embedded so this notebook runs alone. It is unpacked to `kadi_src/` where you can read it."),
         cell("code","SOURCE=\"\"\""+"\n".join(b[i:i+160] for i in range(0,len(b),160))+"\"\"\"\n"+UNPACK%hashlib.sha256(z).hexdigest()),
         cell("code",SECRET),cell("code",LOAD),cell("code",SMOKE)]
-    if mode=="full":cells+=[cell("code",CHOOSE),cell("markdown","## 41 real public certificates"),cell("code",REALC),cell("code",ZIP),cell("markdown","## Same pages, three precision settings"),cell("code",PRECISION),cell("markdown","## Scanned packets, and hiding values on the whole page\nStops itself when the time is up. Results are saved after every packet."),cell("code",FULL%hours)]
+    if mode=="full":cells+=[cell("code",CHOOSE),cell("markdown","## 41 real public certificates"),cell("code",REALC%round(min(1.2,hours*.8),2)),cell("code",ZIP),cell("markdown","## Same pages, three precision settings"),cell("code",PRECISION),cell("markdown","## Scanned packets, and hiding values on the whole page\nStops itself when the time is up. Results are saved after every packet."),cell("code",FULL%hours)]
     return {"nbformat":4,"nbformat_minor":5,"metadata":{"kernelspec":{"display_name":"Python 3","language":"python","name":"python3"},"language_info":{"name":"python"}},"cells":cells}
 if __name__=="__main__":
     a=argparse.ArgumentParser();a.add_argument("--mode",default="full",choices=("smoke","full"));a.add_argument("--hours",type=float,default=2);a.add_argument("--out",default=str(ROOT/"notebooks"));a=a.parse_args()

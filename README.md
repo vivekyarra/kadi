@@ -2,11 +2,13 @@
 
 **The certificate was real. Was the drum?**
 
+**Built on [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) by BharatGen**, for the Patram Innovision Hackathon, Track 4.
+
 Kadi checks the papers that arrive with a medicine ingredient. It rebuilds the chain from maker to factory, shows which hand-off is broken, and tests whether each deciding value was really read from the page.
 
 ![Kadi showing a broken link](submission/shots/2-broken-link.png)
 
-**[Watch the 1:48 video](https://vivekyarra.github.io/kadi/kadi_demo.mp4)** · **[Open the online demo](https://vivekyarra.github.io/kadi/)**
+**[Watch the 2-minute video](https://vivekyarra.github.io/kadi/kadi_demo.mp4)** · **[Open the online demo](https://vivekyarra.github.io/kadi/)**
 
 ## The problem
 
@@ -29,7 +31,7 @@ Drop in your own papers the same way: no forms. Use only documents you are allow
 
 ## How it works
 
-1. **Read.** Patram 1.5 reads every field on a page in one call. It must answer `NOT_ON_PAGE` or `UNREADABLE` rather than guess. A local OCR reader does the same job when no GPU is available, and `/api/config` reports which reader is active.
+1. **Read.** Patram 1.5, by BharatGen, is at the centre of Kadi. It reads every field on a page in one call. It must answer `NOT_ON_PAGE` or `UNREADABLE` rather than guess. A local OCR reader does the same job when no GPU is available, and `/api/config` reports which reader is active.
 2. **Prove.** For each deciding value, Kadi hides it, changes it, zooms in on it, and hides something unrelated, then asks again. A reader that is really looking will lose the answer, follow the change, agree on the zoom, and ignore the unrelated edit.
 3. **Decide.** Plain code applies 15 rules. No model output sets a result.
 

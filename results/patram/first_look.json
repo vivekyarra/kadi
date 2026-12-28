@@ -1,0 +1,33 @@
+{
+ "note": "First Patram 1.5 run on Kaggle, 28 Dec 2026, copied from the notebook output. The full benchmark replaces this when it finishes.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "float16",
+ "gpu": "2 x Tesla T4",
+ "gpu_memory_gb": 14.5,
+ "load_seconds": 139,
+ "real_certificates": {
+  "files": [
+   "avantor-9403",
+   "avantor-9403-QM"
+  ],
+  "values": 12,
+  "exact": 10,
+  "misses": "both product names, read as 'Propylene Glycol, U.S.P.' where our answer was 'Propylene Glycol'"
+ },
+ "hidden_values": {
+  "asked": 2,
+  "still_answered": 0
+ },
+ "values_never_printed": {
+  "asked": 2,
+  "answered": 0
+ },
+ "reading_check": {
+  "pages": 4,
+  "share_correct": 1.0
+ },
+ "seconds_per_full_page": 13.7,
+ "seconds_per_proof_question": 2.2,
+ "known_problem": "In this first run the proof step refused 33 correct values on one test packet. The cause was in Kadi, not Patram: it did not accept UNREADABLE as an answer for a hidden value, drew the changed text too small without system fonts, and zoomed without the label. Fixed the same day."
+}

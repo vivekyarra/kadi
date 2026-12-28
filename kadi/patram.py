@@ -448,7 +448,8 @@ class PageReader(PatramReader):
             if not found or k not in found or (isinstance(v,str) and token in ("UNREADABLE","")) or isinstance(v,(dict,list,bool)):state,text="UNREADABLE",None
             elif v is None or token=="NOT_ON_PAGE":state,text="NOT_ON_PAGE",None
             else:state,text="READ",v.strip()
-            out[k]={"state":state,"text":text,"backend":"patram","request_id":receipt["request_id"]}
+            # "answered" separates Patram saying it cannot read a value from a reply that failed or did not parse.
+            out[k]={"state":state,"text":text,"backend":"patram","request_id":receipt["request_id"],"answered":bool(found) and k in found and not isinstance(v,(dict,list,bool))}
         self.calls.append({**receipt,"raw":raw})
         if self.config.raw_log_dir and raw is not None:self._write_log({**receipt,"state":"PAGE"},raw,None)
         self._cache[ident]=out
