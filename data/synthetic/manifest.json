@@ -1,0 +1,21 @@
+{
+  "schema": "kadi_synthetic_generator_v1",
+  "seed": 271208,
+  "packets": 1000,
+  "clean": 500,
+  "broken": 500,
+  "pdf_pages": 8206,
+  "proof_challenges": 5000,
+  "demo_packets": 6,
+  "elapsed_seconds": 137.766,
+  "packet_input_sha": "1d46abfbe00c2b9aadcc505adea6a0f7cd94f42aeaf9f7396a2f41b1ef31fd64",
+  "answer_sha": "c4b1fc8891fdc17aed1c941c3355812495b9854ee1e57f3f84f28786abed868a",
+  "proof_input_sha": "68c28fd647e46f4b6b87564c1b688d07bfb32167bcf9c643eaec166b38cc4f96",
+  "proof_answer_sha": "9f19a1c32e5c696897ed468e9fbe152ab06c625fa5839d5168f221211b4ed823",
+  "generator_sha": "53eb65c652904222872b0bfcf3df8238081485ac7090aa0296e8f766125d9cac",
+  "pre_score_schema_alignment": {
+    "affected_packets": 53,
+    "reason": "make documented source capacity explicit in R6 generation, before first engine evaluation",
+    "elapsed_seconds": 7.875
+  }
+}

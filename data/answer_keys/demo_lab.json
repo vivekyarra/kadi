@@ -1,0 +1,12 @@
+{
+  "id": "KADI-9005",
+  "split": "development",
+  "supplier_id": 28,
+  "layout_id": 0,
+  "broken": true,
+  "valid_repack": false,
+  "break_type": "sample_wrong_drum",
+  "expected_rule": "R15",
+  "expected_status": "HOLD",
+  "removed_document_ids": []
+}

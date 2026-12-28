@@ -1,0 +1,178 @@
+{
+  "id": "KADI-9001",
+  "synthetic_oracle": true,
+  "order": {
+    "product": "propylene glycol",
+    "grade": "USP",
+    "buyer": "Fictional Works 01-19"
+  },
+  "arrival": {
+    "maker": "Fictional Origin 047",
+    "product": "propylene glycol",
+    "grade": "USP",
+    "batch": "FXR-047-9001",
+    "drum_number": "DRUM-9001-2",
+    "quantity": 97,
+    "unit": "kg",
+    "seal_number": "SEAL-9001-B",
+    "seal_state": "intact",
+    "date": "2026-10-08",
+    "buyer": "Fictional Works 01-19"
+  },
+  "documents": [
+    {
+      "id": "KADI-9001-COA",
+      "type": "coa",
+      "fields": {
+        "number": "C-9001",
+        "issuer": "Fictional Origin 047",
+        "original_maker": "Fictional Origin 047",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-047-9001",
+        "made_on": "2026-09-01",
+        "expiry": "2027-09-01",
+        "deg": "0.04",
+        "eg": "0.01",
+        "testing_lab": "Fictional Origin 047",
+        "signatory": "Synthetic Analyst"
+      }
+    },
+    {
+      "id": "KADI-9001-I1",
+      "type": "invoice",
+      "fields": {
+        "number": "KADI-9001-I1",
+        "date": "2026-10-01",
+        "seller": "Fictional Origin 047",
+        "buyer": "Fictional Trader 047",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-047-9001",
+        "quantity": 100,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "SEAL-9001-A"
+      }
+    },
+    {
+      "id": "KADI-9001-D1",
+      "type": "delivery_note",
+      "fields": {
+        "number": "KADI-9001-I1",
+        "date": "2026-10-01",
+        "seller": "Fictional Origin 047",
+        "buyer": "Fictional Trader 047",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-047-9001",
+        "quantity": 100,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "SEAL-9001-A"
+      }
+    },
+    {
+      "id": "KADI-9001-I2",
+      "type": "invoice",
+      "fields": {
+        "number": "KADI-9001-I2",
+        "date": "2026-10-04",
+        "seller": "Fictional Trader 047",
+        "buyer": "Fictional Works 01-19",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FXR-047-9001",
+        "quantity": 97,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "SEAL-9001-B"
+      }
+    },
+    {
+      "id": "KADI-9001-D2",
+      "type": "delivery_note",
+      "fields": {
+        "number": "KADI-9001-I2",
+        "date": "2026-10-04",
+        "seller": "Fictional Trader 047",
+        "buyer": "Fictional Works 01-19",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FXR-047-9001",
+        "quantity": 97,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "SEAL-9001-B"
+      }
+    },
+    {
+      "id": "KADI-9001-L2",
+      "type": "licence",
+      "fields": {
+        "holder": "Fictional Trader 047",
+        "number": "FICTIONAL-L-047-2",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2027-12-31",
+        "address": "Fictional industrial campus",
+        "permitted_activity": "sale,receipt,repack"
+      }
+    },
+    {
+      "id": "KADI-9001-L1",
+      "type": "licence",
+      "fields": {
+        "holder": "Fictional Origin 047",
+        "number": "FICTIONAL-L-047-1",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2027-12-31",
+        "address": "Fictional industrial campus",
+        "permitted_activity": "manufacture,sale,receipt"
+      }
+    },
+    {
+      "id": "KADI-9001-L3",
+      "type": "licence",
+      "fields": {
+        "holder": "Fictional Works 01-19",
+        "number": "FICTIONAL-L-047-3",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2027-12-31",
+        "address": "Fictional industrial campus",
+        "permitted_activity": "manufacture,receipt"
+      }
+    },
+    {
+      "id": "KADI-9001-LABEL",
+      "type": "label",
+      "fields": {
+        "maker": "Fictional Origin 047",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FXR-047-9001",
+        "drum_number": "DRUM-9001-2",
+        "net_weight": 97,
+        "quantity": 97,
+        "unit": "kg",
+        "seal_number": "SEAL-9001-B",
+        "seal_state": "intact"
+      }
+    },
+    {
+      "id": "KADI-9001-SEAL",
+      "type": "seal",
+      "fields": {
+        "seal_number": "SEAL-9001-B",
+        "seal_state": "intact",
+        "drum_number": "DRUM-9001-2",
+        "batch": "FXR-047-9001"
+      }
+    }
+  ],
+  "split": "calibration",
+  "supplier_id": 47,
+  "layout_id": 4
+}

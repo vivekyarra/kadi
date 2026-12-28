@@ -1,0 +1,598 @@
+{
+  "schema": "kadi_posthoc_two_break_stress_v1",
+  "n": 30,
+  "all_planted_rules_found": {
+    "count": 30,
+    "n": 30,
+    "rate": 1.0,
+    "wilson95": [
+      0.8864866068260369,
+      1.0
+    ]
+  },
+  "broken_complete": {
+    "count": 0,
+    "n": 30,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.11351339317396321
+    ]
+  },
+  "input_label_hashes": {
+    "data/multibreak_stress/packets.json": "f6939c9e47a869b865186ef211389516ff44e80f404cfb737bce4bfa8d172c77",
+    "data/answer_keys/multibreak_stress.json": "709f73a57f7156204038035e5b465dbd038bb887214011ef5aa20d27dc707f18"
+  },
+  "source_hash_before": "a2d2abb0ed858aaa267ce9d732f4403bd41e112d513745749f7ccf95c7840f8d",
+  "source_hash_after": "a2d2abb0ed858aaa267ce9d732f4403bd41e112d513745749f7ccf95c7840f8d",
+  "source_hashes_unchanged": true,
+  "elapsed_seconds": 2.75,
+  "rows": [
+    {
+      "id": "KADI-10000",
+      "breaks": [
+        "high_eg",
+        "broken_seal"
+      ],
+      "expected_rules": [
+        "R7",
+        "R8"
+      ],
+      "actual_rules": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10001",
+      "breaks": [
+        "hidden_maker",
+        "expired_material"
+      ],
+      "expected_rules": [
+        "R1",
+        "R9"
+      ],
+      "actual_rules": [
+        "R1",
+        "R13",
+        "R2",
+        "R3",
+        "R9"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10002",
+      "breaks": [
+        "missing_movement",
+        "wrong_grade"
+      ],
+      "expected_rules": [
+        "R3",
+        "R10"
+      ],
+      "actual_rules": [
+        "R10",
+        "R3"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10003",
+      "breaks": [
+        "expired_licence",
+        "impossible_date"
+      ],
+      "expected_rules": [
+        "R5",
+        "R13"
+      ],
+      "actual_rules": [
+        "R13",
+        "R5"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10004",
+      "breaks": [
+        "altered_value",
+        "swapped_page"
+      ],
+      "expected_rules": [
+        "R12",
+        "R11"
+      ],
+      "actual_rules": [
+        "R11",
+        "R12",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10005",
+      "breaks": [
+        "missing_deg",
+        "instruction"
+      ],
+      "expected_rules": [
+        "R7",
+        "R14"
+      ],
+      "actual_rules": [
+        "R14",
+        "R7"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10006",
+      "breaks": [
+        "high_eg",
+        "broken_seal"
+      ],
+      "expected_rules": [
+        "R7",
+        "R8"
+      ],
+      "actual_rules": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10007",
+      "breaks": [
+        "hidden_maker",
+        "expired_material"
+      ],
+      "expected_rules": [
+        "R1",
+        "R9"
+      ],
+      "actual_rules": [
+        "R1",
+        "R13",
+        "R2",
+        "R3",
+        "R9"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10008",
+      "breaks": [
+        "missing_movement",
+        "wrong_grade"
+      ],
+      "expected_rules": [
+        "R3",
+        "R10"
+      ],
+      "actual_rules": [
+        "R10",
+        "R3"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10009",
+      "breaks": [
+        "expired_licence",
+        "impossible_date"
+      ],
+      "expected_rules": [
+        "R5",
+        "R13"
+      ],
+      "actual_rules": [
+        "R13",
+        "R5"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10010",
+      "breaks": [
+        "altered_value",
+        "swapped_page"
+      ],
+      "expected_rules": [
+        "R12",
+        "R11"
+      ],
+      "actual_rules": [
+        "R11",
+        "R12",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10011",
+      "breaks": [
+        "missing_deg",
+        "instruction"
+      ],
+      "expected_rules": [
+        "R7",
+        "R14"
+      ],
+      "actual_rules": [
+        "R14",
+        "R7"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10012",
+      "breaks": [
+        "high_eg",
+        "broken_seal"
+      ],
+      "expected_rules": [
+        "R7",
+        "R8"
+      ],
+      "actual_rules": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10013",
+      "breaks": [
+        "hidden_maker",
+        "expired_material"
+      ],
+      "expected_rules": [
+        "R1",
+        "R9"
+      ],
+      "actual_rules": [
+        "R1",
+        "R13",
+        "R2",
+        "R3",
+        "R9"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10014",
+      "breaks": [
+        "missing_movement",
+        "wrong_grade"
+      ],
+      "expected_rules": [
+        "R3",
+        "R10"
+      ],
+      "actual_rules": [
+        "R10",
+        "R3"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10015",
+      "breaks": [
+        "expired_licence",
+        "impossible_date"
+      ],
+      "expected_rules": [
+        "R5",
+        "R13"
+      ],
+      "actual_rules": [
+        "R13",
+        "R5"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10016",
+      "breaks": [
+        "altered_value",
+        "swapped_page"
+      ],
+      "expected_rules": [
+        "R12",
+        "R11"
+      ],
+      "actual_rules": [
+        "R11",
+        "R12",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10017",
+      "breaks": [
+        "missing_deg",
+        "instruction"
+      ],
+      "expected_rules": [
+        "R7",
+        "R14"
+      ],
+      "actual_rules": [
+        "R14",
+        "R7"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10018",
+      "breaks": [
+        "high_eg",
+        "broken_seal"
+      ],
+      "expected_rules": [
+        "R7",
+        "R8"
+      ],
+      "actual_rules": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10019",
+      "breaks": [
+        "hidden_maker",
+        "expired_material"
+      ],
+      "expected_rules": [
+        "R1",
+        "R9"
+      ],
+      "actual_rules": [
+        "R1",
+        "R13",
+        "R2",
+        "R3",
+        "R9"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10020",
+      "breaks": [
+        "missing_movement",
+        "wrong_grade"
+      ],
+      "expected_rules": [
+        "R3",
+        "R10"
+      ],
+      "actual_rules": [
+        "R10",
+        "R3"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10021",
+      "breaks": [
+        "expired_licence",
+        "impossible_date"
+      ],
+      "expected_rules": [
+        "R5",
+        "R13"
+      ],
+      "actual_rules": [
+        "R13",
+        "R5"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10022",
+      "breaks": [
+        "altered_value",
+        "swapped_page"
+      ],
+      "expected_rules": [
+        "R12",
+        "R11"
+      ],
+      "actual_rules": [
+        "R11",
+        "R12",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10023",
+      "breaks": [
+        "missing_deg",
+        "instruction"
+      ],
+      "expected_rules": [
+        "R7",
+        "R14"
+      ],
+      "actual_rules": [
+        "R14",
+        "R7"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10024",
+      "breaks": [
+        "high_eg",
+        "broken_seal"
+      ],
+      "expected_rules": [
+        "R7",
+        "R8"
+      ],
+      "actual_rules": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10025",
+      "breaks": [
+        "hidden_maker",
+        "expired_material"
+      ],
+      "expected_rules": [
+        "R1",
+        "R9"
+      ],
+      "actual_rules": [
+        "R1",
+        "R13",
+        "R2",
+        "R3",
+        "R9"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10026",
+      "breaks": [
+        "missing_movement",
+        "wrong_grade"
+      ],
+      "expected_rules": [
+        "R3",
+        "R10"
+      ],
+      "actual_rules": [
+        "R10",
+        "R3"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10027",
+      "breaks": [
+        "expired_licence",
+        "impossible_date"
+      ],
+      "expected_rules": [
+        "R5",
+        "R13"
+      ],
+      "actual_rules": [
+        "R13",
+        "R5"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10028",
+      "breaks": [
+        "altered_value",
+        "swapped_page"
+      ],
+      "expected_rules": [
+        "R12",
+        "R11"
+      ],
+      "actual_rules": [
+        "R11",
+        "R12",
+        "R8"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    },
+    {
+      "id": "KADI-10029",
+      "breaks": [
+        "missing_deg",
+        "instruction"
+      ],
+      "expected_rules": [
+        "R7",
+        "R14"
+      ],
+      "actual_rules": [
+        "R14",
+        "R7"
+      ],
+      "all_planted_rules_found": true,
+      "status": "HOLD",
+      "complete": false
+    }
+  ],
+  "note": "Post-hoc additional 30 actual PDFs, two planted breaks each; oracle logic only, not blind or part of main 1000 benchmark."
+}

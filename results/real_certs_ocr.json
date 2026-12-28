@@ -1,0 +1,2227 @@
+{
+ "summary": {
+  "all": {
+   "documents": 41,
+   "printed_read_right": {
+    "count": 128,
+    "n": 153,
+    "rate": 0.8366013071895425,
+    "wilson95": [
+     0.7699096584814329,
+     0.8868044576359952
+    ]
+   },
+   "printed_read_wrong": 2,
+   "sent_to_person": 23,
+   "wrongly_called_absent": 0,
+   "absent_not_invented": {
+    "count": 83,
+    "n": 83,
+    "rate": 1.0,
+    "wilson95": [
+     0.9557646903580285,
+     1.0
+    ]
+   },
+   "answers_given_that_were_right": {
+    "count": 128,
+    "n": 130,
+    "rate": 0.9846153846153847,
+    "wilson95": [
+     0.9456415388402235,
+     0.9957707941559446
+    ]
+   }
+  },
+  "scan": {
+   "documents": 23,
+   "printed_read_right": {
+    "count": 62,
+    "n": 83,
+    "rate": 0.7469879518072289,
+    "wilson95": [
+     0.6439770378335451,
+     0.8281476887288545
+    ]
+   },
+   "printed_read_wrong": 1,
+   "sent_to_person": 20,
+   "wrongly_called_absent": 0,
+   "absent_not_invented": {
+    "count": 46,
+    "n": 46,
+    "rate": 1.0,
+    "wilson95": [
+     0.9229264369144236,
+     1.0
+    ]
+   },
+   "answers_given_that_were_right": {
+    "count": 62,
+    "n": 63,
+    "rate": 0.9841269841269841,
+    "wilson95": [
+     0.9154147454056188,
+     0.9971925057861305
+    ]
+   }
+  },
+  "digital": {
+   "documents": 18,
+   "printed_read_right": {
+    "count": 66,
+    "n": 70,
+    "rate": 0.9428571428571428,
+    "wilson95": [
+     0.8620804952516207,
+     0.9775562208992882
+    ]
+   },
+   "printed_read_wrong": 1,
+   "sent_to_person": 3,
+   "wrongly_called_absent": 0,
+   "absent_not_invented": {
+    "count": 37,
+    "n": 37,
+    "rate": 1.0,
+    "wilson95": [
+     0.9059421741628021,
+     1.0
+    ]
+   },
+   "answers_given_that_were_right": {
+    "count": 66,
+    "n": 67,
+    "rate": 0.9850746268656716,
+    "wilson95": [
+     0.9201813768022218,
+     0.997360428265921
+    ]
+   }
+  },
+  "per_field": {
+   "batch": {
+    "count": 30,
+    "n": 36,
+    "rate": 0.8333333333333334,
+    "wilson95": [
+     0.6810920568872101,
+     0.9212955240498171
+    ]
+   },
+   "made_on": {
+    "count": 32,
+    "n": 37,
+    "rate": 0.8648648648648649,
+    "wilson95": [
+     0.7202258821599069,
+     0.9408670557426785
+    ]
+   },
+   "expiry": {
+    "count": 20,
+    "n": 21,
+    "rate": 0.9523809523809523,
+    "wilson95": [
+     0.7733063992587812,
+     0.9915440121901733
+    ]
+   },
+   "retest_date": {
+    "count": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson95": [
+     0.5101091635454165,
+     1.0
+    ]
+   },
+   "deg": {
+    "count": 20,
+    "n": 28,
+    "rate": 0.7142857142857143,
+    "wilson95": [
+     0.5294071156670481,
+     0.8474600394333065
+    ]
+   },
+   "eg": {
+    "count": 22,
+    "n": 27,
+    "rate": 0.8148148148148148,
+    "wilson95": [
+     0.6330131638145213,
+     0.9181929285702328
+    ]
+   }
+  }
+ },
+ "code": {
+  "alerts.py": "3ecc8f7606f629af189bb2b5ae619c86fac3296d8052e1cf775a73f29a50a524",
+  "api.py": "9031051f27b34bedc4b0c6446ff2b44a01b5d2eabc717179109f0ddf82a171ac",
+  "intake.py": "857c91b2e043e471da62a0a3db83ec4fa465d103c482b64a3a4b88593b7be268",
+  "layout.py": "a8e263b00bdb689b7278ba92cf78b81c104320706ddd8fba416ade10ee09d6e1",
+  "network.py": "16827abf4aa987d32c1cebca580204caff6f6635c5cde3659cc3a778e8cc7c86",
+  "patram.py": "0da48773f9d1c23605f62bb3420279c6a89cfe36906cbd7c9533fee0013caf5c",
+  "phase0.py": "226be9c2a804d001f6fd7780b1ccd92fe9650cb7e6d4b4f525faf90f2f612945",
+  "proof.py": "59a0cf2e07a2643df2fb716f979b123b874ccd2c845ae2cb0d9d19eccbf6b019",
+  "reader.py": "e8e72e55ab8a62be702dc1660e312082202386fea83a6b2f49594700c759c27a",
+  "rules.py": "cba5ed2b6d07c5ba169be70e8d0721acc09bdec011e9bed2c263a912c0a21969",
+  "story.py": "e1a225fa1a58e4a989f9001b8593f15d07f52be70e3b071becdb181badd14567",
+  "values.py": "dddd32ce5b7138a69b40d83fc0b4e2c68048a26e15ff92667d2b02541407f561",
+  "__init__.py": "28a35ed2b7d6a74cc5108e48e49fef2b590b52685cb17fd9d264c489105b1790",
+  "__main__.py": "74b62881c911b19deca0e994c4949a6b937c5688d841e223981f95e3a6f696f7"
+ },
+ "rows": [
+  {
+   "id": "PG-CW-325",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "130300462",
+     "proof": "NOT_RUN",
+     "want": "130300462",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20130204",
+     "proof": "NOT_RUN",
+     "want": "20130204",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 30.8
+  },
+  {
+   "id": "PG-CW-326",
+   "kind": "scan",
+   "type": "other",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "131842577",
+     "proof": "NOT_RUN",
+     "want": "131842577",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20130703",
+     "proof": "NOT_RUN",
+     "want": "20130703",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 20.9
+  },
+  {
+   "id": "PG-CW-327",
+   "kind": "scan",
+   "type": "other",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "132954161",
+     "proof": "NOT_RUN",
+     "want": "132954161",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20130808",
+     "proof": "NOT_RUN",
+     "want": "20130808",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 22.4
+  },
+  {
+   "id": "PG-CW-328",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "133194589",
+     "proof": "NOT_RUN",
+     "want": "133194589",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "11/18/2013",
+     "proof": "NOT_RUN",
+     "want": "11/18/2013",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "<0.001",
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "<0.001",
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "right"
+    }
+   },
+   "seconds": 56.6
+  },
+  {
+   "id": "PG-CW-329",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "133605271",
+     "proof": "NOT_RUN",
+     "want": "133605271",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "1/3/2014",
+     "proof": "NOT_RUN",
+     "want": "1/3/2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Not Detected Pass",
+     "proof": "NOT_RUN",
+     "want": "Not Detected",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Not Detected Pass",
+     "proof": "NOT_RUN",
+     "want": "Not Detected",
+     "score": "right"
+    }
+   },
+   "seconds": 55.6
+  },
+  {
+   "id": "PG-CW-330",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "140410815",
+     "proof": "NOT_RUN",
+     "want": "140410815",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "2/19/2014",
+     "proof": "NOT_RUN",
+     "want": "2/19/2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Not Detected",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Not Detected",
+     "score": "asked"
+    }
+   },
+   "seconds": 48.2
+  },
+  {
+   "id": "PG-CW-331",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "131702377",
+     "proof": "NOT_RUN",
+     "want": "131702377",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "20130703",
+     "score": "asked"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "asked"
+    }
+   },
+   "seconds": 50.7
+  },
+  {
+   "id": "PG-CW-332",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": "131201674",
+     "proof": "NOT_RUN",
+     "want": "G23D29E|131201674",
+     "score": "asked"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "04/26/2013",
+     "proof": "NOT_RUN",
+     "want": "04/26/2013",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "04/26/2015",
+     "proof": "NOT_RUN",
+     "want": "04/26/2015",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 29.7
+  },
+  {
+   "id": "PG-CW-334",
+   "kind": "scan",
+   "type": "other",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "G23D29E",
+     "proof": "NOT_RUN",
+     "want": "G23D29E",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "04/26/2013",
+     "proof": "NOT_RUN",
+     "want": "04/26/2013",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "04/26/2015",
+     "proof": "NOT_RUN",
+     "want": "04/26/2015",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 32.8
+  },
+  {
+   "id": "PG-CW-335",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "134140172",
+     "proof": "NOT_RUN",
+     "want": "130140172",
+     "score": "wrong"
+    },
+    "made_on": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "20130124",
+     "score": "asked"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 41.8
+  },
+  {
+   "id": "PG-CW-336",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20120907",
+     "proof": "NOT_RUN",
+     "want": "20120907",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "deg": {
+     "state": "READ",
+     "text": "0.001",
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "eg": {
+     "state": "READ",
+     "text": "0.001",
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    }
+   },
+   "seconds": 54.4
+  },
+  {
+   "id": "PG-CW-337",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "W10244U",
+     "proof": "NOT_RUN",
+     "want": "W10244U",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "DEC.04,2013",
+     "proof": "NOT_RUN",
+     "want": "DEC. 04, 2013",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "DEC. 04, 2015",
+     "score": "asked"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "LT 1.0",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "LT 1.0",
+     "score": "asked"
+    }
+   },
+   "seconds": 55.6
+  },
+  {
+   "id": "PG-CW-338",
+   "kind": "scan",
+   "type": "other",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "14-176-08",
+     "proof": "NOT_RUN",
+     "want": "14-176-08",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "06/25/2014",
+     "proof": "NOT_RUN",
+     "want": "06/25/2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "06/25/2016",
+     "proof": "NOT_RUN",
+     "want": "06/25/2016",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 45.7
+  },
+  {
+   "id": "PG-CW-339",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "14-128-03",
+     "proof": "NOT_RUN",
+     "want": "14-128-03",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "05/08/14",
+     "proof": "NOT_RUN",
+     "want": "05/08/14",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "05/08/16",
+     "proof": "NOT_RUN",
+     "want": "05/08/16",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 34.9
+  },
+  {
+   "id": "PG-CW-340",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "14-203-06",
+     "score": "asked"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "07/22/2014",
+     "proof": "NOT_RUN",
+     "want": "07/22/2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "07/22/2016",
+     "proof": "NOT_RUN",
+     "want": "07/22/2016",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 43.9
+  },
+  {
+   "id": "PG-CW-341",
+   "kind": "scan",
+   "type": "other",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "14-218-03",
+     "proof": "NOT_RUN",
+     "want": "14-218-03",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "08/06/2014",
+     "proof": "NOT_RUN",
+     "want": "08/06/2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "08/06/2016",
+     "proof": "NOT_RUN",
+     "want": "08/06/2016",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 52.9
+  },
+  {
+   "id": "PG-CW-342",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "141182047",
+     "proof": "NOT_RUN",
+     "want": "141182047",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "M/D/Y",
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.3
+  },
+  {
+   "id": "PG-CW-343",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "142614275",
+     "proof": "NOT_RUN",
+     "want": "142614275",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "9/18/2014",
+     "proof": "NOT_RUN",
+     "want": "9/18/2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "< 0.001",
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "< 0.001",
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "right"
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "id": "PG-CW-344",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "142894741",
+     "proof": "NOT_RUN",
+     "want": "142894741",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "10/28/14",
+     "proof": "NOT_RUN",
+     "want": "10/28/14",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "PASS",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 0.5
+  },
+  {
+   "id": "PG-CW-345",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": "BL41117515",
+     "proof": "NOT_RUN",
+     "want": "BL41117515",
+     "score": "asked"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20141116",
+     "proof": "NOT_RUN",
+     "want": "20141116",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "20161116",
+     "proof": "NOT_RUN",
+     "want": "20161116",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 48.2
+  },
+  {
+   "id": "PG-CW-346",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": "BL50213524",
+     "proof": "NOT_RUN",
+     "want": "BL50213524",
+     "score": "asked"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20150213",
+     "proof": "NOT_RUN",
+     "want": "20150213",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "20170213",
+     "proof": "NOT_RUN",
+     "want": "20170213",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.4
+  },
+  {
+   "id": "PG-CW-347",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "made_on": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "APR.10.2014",
+     "score": "asked"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 44.9
+  },
+  {
+   "id": "PG-CW-348",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "made_on": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "JUL.11.2014",
+     "score": "asked"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 43.8
+  },
+  {
+   "id": "PG-CW-349",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "MAR.20.2014",
+     "proof": "NOT_RUN",
+     "want": "MAR.20.2014",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 39.1
+  },
+  {
+   "id": "PG-CW-350",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "?",
+     "score": null
+    },
+    "made_on": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "expiry": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "asked"
+    }
+   },
+   "seconds": 30.7
+  },
+  {
+   "id": "PG-CW-351",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "UNREADABLE",
+     "text": "BL50213524",
+     "proof": "NOT_RUN",
+     "want": "BL50213524",
+     "score": "asked"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "20150213",
+     "proof": "NOT_RUN",
+     "want": "20150213",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "20170213",
+     "proof": "NOT_RUN",
+     "want": "20170213",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 26.6
+  },
+  {
+   "id": "PG-CW-352",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "151382252",
+     "proof": "NOT_RUN",
+     "want": "151382252",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "05/20/2015",
+     "proof": "NOT_RUN",
+     "want": "05/08/2015",
+     "score": "wrong"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "05/08/2017",
+     "proof": "NOT_RUN",
+     "want": "05/08/2017",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "< 0.001",
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "< 0.001",
+     "proof": "NOT_RUN",
+     "want": "< 0.001",
+     "score": "right"
+    }
+   },
+   "seconds": 0.3
+  },
+  {
+   "id": "PG-CW-353",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "152303713",
+     "proof": "NOT_RUN",
+     "want": "152303713",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "08/07/2015",
+     "proof": "NOT_RUN",
+     "want": "08/07/2015",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "08/06/2017",
+     "proof": "NOT_RUN",
+     "want": "08/06/2017",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 0.3
+  },
+  {
+   "id": "PG-CW-354",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "152924521",
+     "proof": "NOT_RUN",
+     "want": "152924521",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "09302015",
+     "proof": "NOT_RUN",
+     "want": "09302015",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "09292017",
+     "proof": "NOT_RUN",
+     "want": "09292017",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Passes",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Passes",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "id": "PG-CW-355",
+   "kind": "scan",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "153174954",
+     "proof": "NOT_RUN",
+     "want": "153174954",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "11/13/2015",
+     "proof": "NOT_RUN",
+     "want": "11/13/2015",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "11/12/2017",
+     "proof": "NOT_RUN",
+     "want": "11/12/2017",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "Pass",
+     "proof": "NOT_RUN",
+     "want": "Pass",
+     "score": "right"
+    }
+   },
+   "seconds": 30.6
+  },
+  {
+   "id": "PG-FI-233572",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "233572",
+     "proof": "NOT_RUN",
+     "want": "233572",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "READ",
+     "text": "Dec/2026",
+     "proof": "NOT_RUN",
+     "want": "Dec/2026",
+     "score": "right"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.4
+  },
+  {
+   "id": "PG-FI-255660",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "255660",
+     "proof": "NOT_RUN",
+     "want": "255660",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "READ",
+     "text": "19/Oct/2028",
+     "proof": "NOT_RUN",
+     "want": "19/Oct/2028",
+     "score": "right"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.5
+  },
+  {
+   "id": "PG-LA-5001135",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "5001135/1.1",
+     "proof": "NOT_RUN",
+     "want": "5001135/1.1",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "01/22/2025",
+     "proof": "NOT_RUN",
+     "want": "01/22/2025",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "01/21/2027",
+     "proof": "NOT_RUN",
+     "want": "01/21/2027",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "<0.10",
+     "proof": "NOT_RUN",
+     "want": "<0.10",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "<0.10",
+     "proof": "NOT_RUN",
+     "want": "<0.10",
+     "score": "right"
+    }
+   },
+   "seconds": 0.5
+  },
+  {
+   "id": "PG-LA-5001227",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "5001227/1.1",
+     "proof": "NOT_RUN",
+     "want": "5001227/1.1",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "01/26/2025",
+     "proof": "NOT_RUN",
+     "want": "01/26/2025",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "01/25/2027",
+     "proof": "NOT_RUN",
+     "want": "01/25/2027",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "UNREADABLE",
+     "text": "Max 0.008, wt%",
+     "proof": "NOT_RUN",
+     "want": "<0.10|<0.001",
+     "score": "asked"
+    },
+    "eg": {
+     "state": "UNREADABLE",
+     "text": "Max 0.008, wt%",
+     "proof": "NOT_RUN",
+     "want": "<0.10|<0.001",
+     "score": "asked"
+    }
+   },
+   "seconds": 0.5
+  },
+  {
+   "id": "PG-LA-5001389",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "5001389/5.1",
+     "proof": "NOT_RUN",
+     "want": "5001389/5.1",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "04/09/2025",
+     "proof": "NOT_RUN",
+     "want": "04/09/2025",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "04/08/2029",
+     "proof": "NOT_RUN",
+     "want": "04/08/2029",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "id": "PG-LA-5001480-11",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "5001480/1.1",
+     "proof": "NOT_RUN",
+     "want": "5001480/1.1",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "05/22/2025",
+     "proof": "NOT_RUN",
+     "want": "05/22/2025",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "05/21/2027",
+     "proof": "NOT_RUN",
+     "want": "05/21/2027",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "id": "PG-LA-5001480-12",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "5001480/1.2",
+     "proof": "NOT_RUN",
+     "want": "5001480/1.2",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "06/12/2025",
+     "proof": "NOT_RUN",
+     "want": "06/12/2025",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "06/11/2027",
+     "proof": "NOT_RUN",
+     "want": "06/11/2027",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "eg": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    }
+   },
+   "seconds": 0.3
+  },
+  {
+   "id": "PG-AV-2",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "0000149948",
+     "proof": "NOT_RUN",
+     "want": "0000149948",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "2016/06/28",
+     "proof": "NOT_RUN",
+     "want": "2016/06/28",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "READ",
+     "text": "2021/06/27",
+     "proof": "NOT_RUN",
+     "want": "2021/06/27",
+     "score": "right"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "< 0.10",
+     "proof": "NOT_RUN",
+     "want": "< 0.10|< 0.1",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "< 0.10",
+     "proof": "NOT_RUN",
+     "want": "< 0.10|< 0.1",
+     "score": "right"
+    }
+   },
+   "seconds": 0.7
+  },
+  {
+   "id": "PG-AV-25G0861052",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "25G0861052",
+     "proof": "NOT_RUN",
+     "want": "25G0861052",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "2025-04-02",
+     "proof": "NOT_RUN",
+     "want": "2025-04-02",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "2027-04-02",
+     "proof": "NOT_RUN",
+     "want": "2027-04-02",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "<0.10 %",
+     "proof": "NOT_RUN",
+     "want": "<0.10 %|<0.1 %",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "<0.10 %",
+     "proof": "NOT_RUN",
+     "want": "<0.10 %|<0.1 %|<620 ppm",
+     "score": "right"
+    }
+   },
+   "seconds": 1.2
+  },
+  {
+   "id": "PG-AV-23B2361020",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "23B2361020",
+     "proof": "NOT_RUN",
+     "want": "23B2361020",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "2022-10-16",
+     "proof": "NOT_RUN",
+     "want": "2022-10-16",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "READ",
+     "text": "2023-10-16",
+     "proof": "NOT_RUN",
+     "want": "2023-10-16",
+     "score": "right"
+    },
+    "retest_date": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "< 0.10 %",
+     "proof": "NOT_RUN",
+     "want": "< 0.10 %|< 0.1 %",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "< 0.10 %",
+     "proof": "NOT_RUN",
+     "want": "< 0.10 %|< 0.1 %|<620 ppm",
+     "score": "right"
+    }
+   },
+   "seconds": 0.9
+  },
+  {
+   "id": "PG-AV-0000183531",
+   "kind": "digital",
+   "type": "coa",
+   "fields": {
+    "batch": {
+     "state": "READ",
+     "text": "0000183531",
+     "proof": "NOT_RUN",
+     "want": "0000183531",
+     "score": "right"
+    },
+    "made_on": {
+     "state": "READ",
+     "text": "2017/02/09",
+     "proof": "NOT_RUN",
+     "want": "2017/02/09",
+     "score": "right"
+    },
+    "expiry": {
+     "state": "NOT_ON_PAGE",
+     "text": null,
+     "proof": "NOT_RUN",
+     "want": null,
+     "score": "absent_ok"
+    },
+    "retest_date": {
+     "state": "READ",
+     "text": "2022/02/08",
+     "proof": "NOT_RUN",
+     "want": "2022/02/08",
+     "score": "right"
+    },
+    "deg": {
+     "state": "READ",
+     "text": "< 0.10",
+     "proof": "NOT_RUN",
+     "want": "< 0.10|< 0.1",
+     "score": "right"
+    },
+    "eg": {
+     "state": "READ",
+     "text": "< 0.10",
+     "proof": "NOT_RUN",
+     "want": "< 0.10|< 0.1|<620",
+     "score": "right"
+    }
+   },
+   "seconds": 0.5
+  }
+ ]
+}

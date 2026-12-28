@@ -1,0 +1,663 @@
+{
+  "demos": [
+    {
+      "id": "four_firms",
+      "title": "Four firms, one drum",
+      "description": "Fictional packet: a sealed drum is opened and repacked by a fragrance firm before it reaches the factory",
+      "files": [
+        "data/demo/four_firms/FF-COA.pdf",
+        "data/demo/four_firms/FF-INV1.pdf",
+        "data/demo/four_firms/FF-DEL1.pdf",
+        "data/demo/four_firms/FF-INV2.pdf",
+        "data/demo/four_firms/FF-DEL2.pdf",
+        "data/demo/four_firms/FF-INV3.pdf",
+        "data/demo/four_firms/FF-DEL3.pdf",
+        "data/demo/four_firms/FF-INV4.pdf",
+        "data/demo/four_firms/FF-DEL4.pdf",
+        "data/demo/four_firms/FF-LIC1.pdf",
+        "data/demo/four_firms/FF-LIC2.pdf",
+        "data/demo/four_firms/FF-LIC5.pdf",
+        "data/demo/four_firms/FF-LABEL.png"
+      ],
+      "documents": [
+        {
+          "id": "FF-COA",
+          "type": "coa",
+          "path": "data/demo/four_firms/FF-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-INV1",
+          "type": "invoice",
+          "path": "data/demo/four_firms/FF-INV1.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-DEL1",
+          "type": "delivery_note",
+          "path": "data/demo/four_firms/FF-DEL1.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-INV2",
+          "type": "invoice",
+          "path": "data/demo/four_firms/FF-INV2.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-DEL2",
+          "type": "delivery_note",
+          "path": "data/demo/four_firms/FF-DEL2.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-INV3",
+          "type": "invoice",
+          "path": "data/demo/four_firms/FF-INV3.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-DEL3",
+          "type": "delivery_note",
+          "path": "data/demo/four_firms/FF-DEL3.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-INV4",
+          "type": "invoice",
+          "path": "data/demo/four_firms/FF-INV4.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-DEL4",
+          "type": "delivery_note",
+          "path": "data/demo/four_firms/FF-DEL4.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-LIC1",
+          "type": "licence",
+          "path": "data/demo/four_firms/FF-LIC1.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-LIC2",
+          "type": "licence",
+          "path": "data/demo/four_firms/FF-LIC2.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-LIC5",
+          "type": "licence",
+          "path": "data/demo/four_firms/FF-LIC5.pdf",
+          "page": 1
+        },
+        {
+          "id": "FF-LABEL",
+          "type": "label",
+          "path": "data/demo/four_firms/FF-LABEL.png",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Neem Fictional Pharma"
+      },
+      "arrival": {
+        "maker": "Hanbit Fictional Chemicals",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "MF-219",
+        "drum_number": "MF-D1",
+        "quantity": 50,
+        "unit": "kg",
+        "seal_number": "MF-01",
+        "seal_state": "unsealed",
+        "date": "2026-08-26",
+        "buyer": "Neem Fictional Pharma"
+      },
+      "sample": null,
+      "packet_file": "data/demo/four_firms/oracle_packet.json"
+    },
+    {
+      "id": "complete",
+      "title": "Complete chain",
+      "description": "Fictional test delivery with physical page artifacts",
+      "files": [
+        "data/demo/complete/KADI-9000-COA.pdf",
+        "data/demo/complete/KADI-9000-I1.pdf",
+        "data/demo/complete/KADI-9000-D1.pdf",
+        "data/demo/complete/KADI-9000-L1.pdf",
+        "data/demo/complete/KADI-9000-L3.pdf",
+        "data/demo/complete/KADI-9000-LABEL.png",
+        "data/demo/complete/KADI-9000-SEAL.png",
+        "data/demo/complete/KADI-9000-LAB.pdf"
+      ],
+      "documents": [
+        {
+          "id": "KADI-9000-COA",
+          "type": "coa",
+          "path": "data/demo/complete/KADI-9000-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-I1",
+          "type": "invoice",
+          "path": "data/demo/complete/KADI-9000-I1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-D1",
+          "type": "delivery_note",
+          "path": "data/demo/complete/KADI-9000-D1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-L1",
+          "type": "licence",
+          "path": "data/demo/complete/KADI-9000-L1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-L3",
+          "type": "licence",
+          "path": "data/demo/complete/KADI-9000-L3.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-LABEL",
+          "type": "label",
+          "path": "data/demo/complete/KADI-9000-LABEL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-SEAL",
+          "type": "seal",
+          "path": "data/demo/complete/KADI-9000-SEAL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9000-LAB",
+          "type": "lab_report",
+          "path": "data/demo/complete/KADI-9000-LAB.pdf",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Fictional Works 00-06"
+      },
+      "arrival": {
+        "maker": "Fictional Origin 023",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-023-9000",
+        "drum_number": "DRUM-9000-1",
+        "quantity": 125,
+        "unit": "kg",
+        "seal_number": "SEAL-9000-A",
+        "seal_state": "intact",
+        "date": "2026-10-08",
+        "buyer": "Fictional Works 00-06"
+      },
+      "packet_file": "data/demo/complete/oracle_packet.json",
+      "sample": {
+        "sample_number": "SAMP-9000",
+        "drum_number": "DRUM-9000-1",
+        "date": "2026-10-09"
+      }
+    },
+    {
+      "id": "broken",
+      "title": "Broken handoff",
+      "description": "Fictional test delivery with physical page artifacts",
+      "files": [
+        "data/demo/broken/KADI-9001-COA.pdf",
+        "data/demo/broken/KADI-9001-I1.pdf",
+        "data/demo/broken/KADI-9001-D1.pdf",
+        "data/demo/broken/KADI-9001-I2.pdf",
+        "data/demo/broken/KADI-9001-D2.pdf",
+        "data/demo/broken/KADI-9001-L2.pdf",
+        "data/demo/broken/KADI-9001-L1.pdf",
+        "data/demo/broken/KADI-9001-L3.pdf",
+        "data/demo/broken/KADI-9001-LABEL.png",
+        "data/demo/broken/KADI-9001-SEAL.png"
+      ],
+      "documents": [
+        {
+          "id": "KADI-9001-COA",
+          "type": "coa",
+          "path": "data/demo/broken/KADI-9001-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-I1",
+          "type": "invoice",
+          "path": "data/demo/broken/KADI-9001-I1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-D1",
+          "type": "delivery_note",
+          "path": "data/demo/broken/KADI-9001-D1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-I2",
+          "type": "invoice",
+          "path": "data/demo/broken/KADI-9001-I2.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-D2",
+          "type": "delivery_note",
+          "path": "data/demo/broken/KADI-9001-D2.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-L2",
+          "type": "licence",
+          "path": "data/demo/broken/KADI-9001-L2.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-L1",
+          "type": "licence",
+          "path": "data/demo/broken/KADI-9001-L1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-L3",
+          "type": "licence",
+          "path": "data/demo/broken/KADI-9001-L3.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-LABEL",
+          "type": "label",
+          "path": "data/demo/broken/KADI-9001-LABEL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9001-SEAL",
+          "type": "seal",
+          "path": "data/demo/broken/KADI-9001-SEAL.png",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Fictional Works 01-19"
+      },
+      "arrival": {
+        "maker": "Fictional Origin 047",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FXR-047-9001",
+        "drum_number": "DRUM-9001-2",
+        "quantity": 97,
+        "unit": "kg",
+        "seal_number": "SEAL-9001-B",
+        "seal_state": "intact",
+        "date": "2026-10-08",
+        "buyer": "Fictional Works 01-19"
+      },
+      "packet_file": "data/demo/broken/oracle_packet.json",
+      "sample": null
+    },
+    {
+      "id": "ambiguous",
+      "title": "Uncertain page",
+      "description": "Fictional test delivery with physical page artifacts",
+      "files": [
+        "data/demo/ambiguous/KADI-9002-COA.pdf",
+        "data/demo/ambiguous/KADI-9002-I1.pdf",
+        "data/demo/ambiguous/KADI-9002-D1.pdf",
+        "data/demo/ambiguous/KADI-9002-L1.pdf",
+        "data/demo/ambiguous/KADI-9002-L3.pdf",
+        "data/demo/ambiguous/KADI-9002-LABEL.png",
+        "data/demo/ambiguous/KADI-9002-SEAL.png"
+      ],
+      "documents": [
+        {
+          "id": "KADI-9002-COA",
+          "type": "coa",
+          "path": "data/demo/ambiguous/KADI-9002-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9002-I1",
+          "type": "invoice",
+          "path": "data/demo/ambiguous/KADI-9002-I1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9002-D1",
+          "type": "delivery_note",
+          "path": "data/demo/ambiguous/KADI-9002-D1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9002-L1",
+          "type": "licence",
+          "path": "data/demo/ambiguous/KADI-9002-L1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9002-L3",
+          "type": "licence",
+          "path": "data/demo/ambiguous/KADI-9002-L3.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9002-LABEL",
+          "type": "label",
+          "path": "data/demo/ambiguous/KADI-9002-LABEL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9002-SEAL",
+          "type": "seal",
+          "path": "data/demo/ambiguous/KADI-9002-SEAL.png",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Fictional Works 02-16"
+      },
+      "arrival": {
+        "maker": "Fictional Origin 110",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-110-9002",
+        "drum_number": "DRUM-9002-1",
+        "quantity": 100,
+        "unit": "kg",
+        "seal_number": "SEAL-9002-A",
+        "seal_state": "intact",
+        "date": "2026-10-08",
+        "buyer": "Fictional Works 02-16"
+      },
+      "packet_file": "data/demo/ambiguous/oracle_packet.json",
+      "sample": null
+    },
+    {
+      "id": "repack",
+      "title": "Documented repack",
+      "description": "Fictional test delivery with physical page artifacts",
+      "files": [
+        "data/demo/repack/KADI-9003-COA.pdf",
+        "data/demo/repack/KADI-9003-I1.pdf",
+        "data/demo/repack/KADI-9003-D1.pdf",
+        "data/demo/repack/KADI-9003-R.pdf",
+        "data/demo/repack/KADI-9003-I2.pdf",
+        "data/demo/repack/KADI-9003-D2.pdf",
+        "data/demo/repack/KADI-9003-L2.pdf",
+        "data/demo/repack/KADI-9003-L1.pdf",
+        "data/demo/repack/KADI-9003-L3.pdf",
+        "data/demo/repack/KADI-9003-LABEL.png",
+        "data/demo/repack/KADI-9003-SEAL.png"
+      ],
+      "documents": [
+        {
+          "id": "KADI-9003-COA",
+          "type": "coa",
+          "path": "data/demo/repack/KADI-9003-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-I1",
+          "type": "invoice",
+          "path": "data/demo/repack/KADI-9003-I1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-D1",
+          "type": "delivery_note",
+          "path": "data/demo/repack/KADI-9003-D1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-R",
+          "type": "repack_record",
+          "path": "data/demo/repack/KADI-9003-R.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-I2",
+          "type": "invoice",
+          "path": "data/demo/repack/KADI-9003-I2.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-D2",
+          "type": "delivery_note",
+          "path": "data/demo/repack/KADI-9003-D2.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-L2",
+          "type": "licence",
+          "path": "data/demo/repack/KADI-9003-L2.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-L1",
+          "type": "licence",
+          "path": "data/demo/repack/KADI-9003-L1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-L3",
+          "type": "licence",
+          "path": "data/demo/repack/KADI-9003-L3.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-LABEL",
+          "type": "label",
+          "path": "data/demo/repack/KADI-9003-LABEL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9003-SEAL",
+          "type": "seal",
+          "path": "data/demo/repack/KADI-9003-SEAL.png",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Fictional Works 02-01"
+      },
+      "arrival": {
+        "maker": "Fictional Origin 109",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FXR-109-9003",
+        "drum_number": "DRUM-9003-2",
+        "quantity": 199,
+        "unit": "kg",
+        "seal_number": "SEAL-9003-B",
+        "seal_state": "intact",
+        "date": "2026-10-08",
+        "buyer": "Fictional Works 02-01"
+      },
+      "packet_file": "data/demo/repack/oracle_packet.json",
+      "sample": null
+    },
+    {
+      "id": "seal",
+      "title": "Broken seal",
+      "description": "Fictional test delivery with physical page artifacts",
+      "files": [
+        "data/demo/seal/KADI-9004-COA.pdf",
+        "data/demo/seal/KADI-9004-I1.pdf",
+        "data/demo/seal/KADI-9004-D1.pdf",
+        "data/demo/seal/KADI-9004-L1.pdf",
+        "data/demo/seal/KADI-9004-L3.pdf",
+        "data/demo/seal/KADI-9004-LABEL.png",
+        "data/demo/seal/KADI-9004-SEAL.png"
+      ],
+      "documents": [
+        {
+          "id": "KADI-9004-COA",
+          "type": "coa",
+          "path": "data/demo/seal/KADI-9004-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9004-I1",
+          "type": "invoice",
+          "path": "data/demo/seal/KADI-9004-I1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9004-D1",
+          "type": "delivery_note",
+          "path": "data/demo/seal/KADI-9004-D1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9004-L1",
+          "type": "licence",
+          "path": "data/demo/seal/KADI-9004-L1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9004-L3",
+          "type": "licence",
+          "path": "data/demo/seal/KADI-9004-L3.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9004-LABEL",
+          "type": "label",
+          "path": "data/demo/seal/KADI-9004-LABEL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9004-SEAL",
+          "type": "seal",
+          "path": "data/demo/seal/KADI-9004-SEAL.png",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Fictional Works 02-11"
+      },
+      "arrival": {
+        "maker": "Fictional Origin 082",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-082-9004",
+        "drum_number": "DRUM-9004-1",
+        "quantity": 150,
+        "unit": "kg",
+        "seal_number": "SEAL-9004-A",
+        "seal_state": "broken",
+        "date": "2026-10-08",
+        "buyer": "Fictional Works 02-11"
+      },
+      "packet_file": "data/demo/seal/oracle_packet.json",
+      "sample": null
+    },
+    {
+      "id": "lab",
+      "title": "Wrong sample identity",
+      "description": "Fictional test delivery with physical page artifacts",
+      "files": [
+        "data/demo/lab/KADI-9005-COA.pdf",
+        "data/demo/lab/KADI-9005-I1.pdf",
+        "data/demo/lab/KADI-9005-D1.pdf",
+        "data/demo/lab/KADI-9005-L1.pdf",
+        "data/demo/lab/KADI-9005-L3.pdf",
+        "data/demo/lab/KADI-9005-LABEL.png",
+        "data/demo/lab/KADI-9005-SEAL.png",
+        "data/demo/lab/KADI-9005-LAB.pdf"
+      ],
+      "documents": [
+        {
+          "id": "KADI-9005-COA",
+          "type": "coa",
+          "path": "data/demo/lab/KADI-9005-COA.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-I1",
+          "type": "invoice",
+          "path": "data/demo/lab/KADI-9005-I1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-D1",
+          "type": "delivery_note",
+          "path": "data/demo/lab/KADI-9005-D1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-L1",
+          "type": "licence",
+          "path": "data/demo/lab/KADI-9005-L1.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-L3",
+          "type": "licence",
+          "path": "data/demo/lab/KADI-9005-L3.pdf",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-LABEL",
+          "type": "label",
+          "path": "data/demo/lab/KADI-9005-LABEL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-SEAL",
+          "type": "seal",
+          "path": "data/demo/lab/KADI-9005-SEAL.png",
+          "page": 1
+        },
+        {
+          "id": "KADI-9005-LAB",
+          "type": "lab_report",
+          "path": "data/demo/lab/KADI-9005-LAB.pdf",
+          "page": 1
+        }
+      ],
+      "order": {
+        "product": "propylene glycol",
+        "grade": "USP",
+        "buyer": "Fictional Works 00-12"
+      },
+      "arrival": {
+        "maker": "Fictional Origin 028",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-028-9005",
+        "drum_number": "DRUM-9005-1",
+        "quantity": 125,
+        "unit": "kg",
+        "seal_number": "SEAL-9005-A",
+        "seal_state": "intact",
+        "date": "2026-10-08",
+        "buyer": "Fictional Works 00-12"
+      },
+      "packet_file": "data/demo/lab/oracle_packet.json",
+      "sample": {
+        "sample_number": "SAMP-9005",
+        "drum_number": "DRUM-9005-1",
+        "date": "2026-10-09"
+      }
+    }
+  ]
+}

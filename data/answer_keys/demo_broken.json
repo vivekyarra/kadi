@@ -1,0 +1,14 @@
+{
+  "id": "KADI-9001",
+  "split": "calibration",
+  "supplier_id": 47,
+  "layout_id": 4,
+  "broken": true,
+  "valid_repack": false,
+  "break_type": "missing_repack",
+  "expected_rule": "R4",
+  "expected_status": "HOLD",
+  "removed_document_ids": [
+    "KADI-9001-R"
+  ]
+}

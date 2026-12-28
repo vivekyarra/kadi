@@ -1,0 +1,82 @@
+{
+  "version": "KADI-PG-DEMO-2026-12-v2",
+  "country": "IN",
+  "material": "propylene glycol",
+  "expert_reviewed": false,
+  "clinical_release": false,
+  "limits_percent": {
+    "deg": "0.10",
+    "eg": "0.10"
+  },
+  "licence": {
+    "allowed_types": [
+      "drug",
+      "drug licence",
+      "drug license",
+      "manufacturing licence",
+      "wholesale licence",
+      "import licence",
+      "pharmaceutical",
+      "pharma",
+      "drug manufacturing",
+      "drug wholesale",
+      "drug import",
+      "drug manufacturing licence",
+      "drug wholesale licence",
+      "drug import licence"
+    ],
+    "activities": {
+      "seller": [
+        "sale",
+        "sell",
+        "distribution",
+        "wholesale",
+        "manufacture",
+        "manufacturing",
+        "import"
+      ],
+      "buyer": [
+        "receipt",
+        "receive",
+        "purchase",
+        "distribution",
+        "wholesale",
+        "manufacture",
+        "manufacturing",
+        "import",
+        "storage"
+      ],
+      "repacker": [
+        "repack",
+        "repacking",
+        "manufacture",
+        "manufacturing"
+      ]
+    }
+  },
+  "quantity_units": {
+    "kg": "1",
+    "g": "0.001",
+    "mg": "0.000001",
+    "kgs": "1",
+    "kilogram": "1",
+    "kilograms": "1",
+    "mt": "1000",
+    "t": "1000",
+    "tonne": "1000",
+    "tonnes": "1000",
+    "metric ton": "1000",
+    "metric tons": "1000",
+    "lb": "0.45359237",
+    "lbs": "0.45359237"
+  },
+  "note": "Illustrative research rules; qualified pharma quality/regulatory specialists must confirm before real use.",
+  "date_order": "DMY",
+  "product_synonyms": {
+    "12propanediol": "propyleneglycol",
+    "propane12diol": "propyleneglycol",
+    "monopropyleneglycol": "propyleneglycol"
+  },
+  "repack_unaccounted_fraction": "0.005",
+  "repack_declared_loss_fraction": "0.05"
+}

@@ -1,0 +1,234 @@
+{
+  "id": "FOUR-FIRMS",
+  "synthetic_oracle": true,
+  "order": {
+    "product": "propylene glycol",
+    "grade": "USP",
+    "buyer": "Neem Fictional Pharma"
+  },
+  "arrival": {
+    "maker": "Hanbit Fictional Chemicals",
+    "product": "propylene glycol",
+    "grade": "USP",
+    "batch": "MF-219",
+    "drum_number": "MF-D1",
+    "quantity": 50,
+    "unit": "kg",
+    "seal_number": "MF-01",
+    "seal_state": "unsealed",
+    "date": "2026-08-26",
+    "buyer": "Neem Fictional Pharma"
+  },
+  "documents": [
+    {
+      "id": "FF-COA",
+      "type": "coa",
+      "fields": {
+        "number": "HB-22017",
+        "issuer": "Hanbit Fictional Chemicals",
+        "original_maker": "Hanbit Fictional Chemicals",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "HB-4471",
+        "made_on": "2026-06-02",
+        "expiry": "2028-06-01",
+        "deg": "0.02",
+        "eg": "0.01",
+        "testing_lab": "Hanbit Fictional Chemicals",
+        "signatory": "Fictional Analyst"
+      }
+    },
+    {
+      "id": "FF-INV1",
+      "type": "invoice",
+      "fields": {
+        "number": "FF-101",
+        "date": "2026-07-10",
+        "seller": "Hanbit Fictional Chemicals",
+        "buyer": "Asha Fictional Distributors",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "HB-4471",
+        "quantity": 215,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "HB-SEAL-88"
+      }
+    },
+    {
+      "id": "FF-DEL1",
+      "type": "delivery_note",
+      "fields": {
+        "number": "FF-101",
+        "date": "2026-07-10",
+        "seller": "Hanbit Fictional Chemicals",
+        "buyer": "Asha Fictional Distributors",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "HB-4471",
+        "quantity": 215,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "HB-SEAL-88"
+      }
+    },
+    {
+      "id": "FF-INV2",
+      "type": "invoice",
+      "fields": {
+        "number": "FF-201",
+        "date": "2026-08-04",
+        "seller": "Asha Fictional Distributors",
+        "buyer": "Malar Fictional Fragrances",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "HB-4471",
+        "quantity": 215,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "HB-SEAL-88"
+      }
+    },
+    {
+      "id": "FF-DEL2",
+      "type": "delivery_note",
+      "fields": {
+        "number": "FF-201",
+        "date": "2026-08-04",
+        "seller": "Asha Fictional Distributors",
+        "buyer": "Malar Fictional Fragrances",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "HB-4471",
+        "quantity": 215,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "HB-SEAL-88"
+      }
+    },
+    {
+      "id": "FF-INV3",
+      "type": "invoice",
+      "fields": {
+        "number": "FF-301",
+        "date": "2026-08-20",
+        "seller": "Malar Fictional Fragrances",
+        "buyer": "Udaya Fictional Traders",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "MF-219",
+        "quantity": 50,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "MF-01"
+      }
+    },
+    {
+      "id": "FF-DEL3",
+      "type": "delivery_note",
+      "fields": {
+        "number": "FF-301",
+        "date": "2026-08-20",
+        "seller": "Malar Fictional Fragrances",
+        "buyer": "Udaya Fictional Traders",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "MF-219",
+        "quantity": 50,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "MF-01"
+      }
+    },
+    {
+      "id": "FF-INV4",
+      "type": "invoice",
+      "fields": {
+        "number": "FF-401",
+        "date": "2026-08-25",
+        "seller": "Udaya Fictional Traders",
+        "buyer": "Neem Fictional Pharma",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "MF-219",
+        "quantity": 50,
+        "unit": "kg",
+        "containers": 2,
+        "seal_number": "MF-01"
+      }
+    },
+    {
+      "id": "FF-DEL4",
+      "type": "delivery_note",
+      "fields": {
+        "number": "FF-401",
+        "date": "2026-08-25",
+        "seller": "Udaya Fictional Traders",
+        "buyer": "Neem Fictional Pharma",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "MF-219",
+        "quantity": 50,
+        "unit": "kg",
+        "containers": 2,
+        "seal_number": "MF-01"
+      }
+    },
+    {
+      "id": "FF-LIC1",
+      "type": "licence",
+      "fields": {
+        "holder": "Hanbit Fictional Chemicals",
+        "number": "FICTIONAL-1",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2028-12-31",
+        "address": "Fictional estate",
+        "permitted_activity": "manufacture,sale"
+      }
+    },
+    {
+      "id": "FF-LIC2",
+      "type": "licence",
+      "fields": {
+        "holder": "Asha Fictional Distributors",
+        "number": "FICTIONAL-2",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2028-12-31",
+        "address": "Fictional estate",
+        "permitted_activity": "sale,receipt"
+      }
+    },
+    {
+      "id": "FF-LIC5",
+      "type": "licence",
+      "fields": {
+        "holder": "Neem Fictional Pharma",
+        "number": "FICTIONAL-5",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2028-12-31",
+        "address": "Fictional estate",
+        "permitted_activity": "manufacture,receipt"
+      }
+    },
+    {
+      "id": "FF-LABEL",
+      "type": "label",
+      "fields": {
+        "maker": "Hanbit Fictional Chemicals",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "MF-219",
+        "drum_number": "MF-D1",
+        "net_weight": 50,
+        "quantity": 50,
+        "unit": "kg",
+        "seal_number": "MF-01",
+        "seal_state": "unsealed"
+      }
+    }
+  ],
+  "layout_id": 0
+}

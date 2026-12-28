@@ -1,0 +1,12 @@
+{
+  "id": "KADI-9002",
+  "split": "test",
+  "supplier_id": 110,
+  "layout_id": 6,
+  "broken": true,
+  "valid_repack": false,
+  "break_type": "instruction",
+  "expected_rule": "R14",
+  "expected_status": "NEEDS A PERSON",
+  "removed_document_ids": []
+}

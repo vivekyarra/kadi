@@ -1,0 +1,7 @@
+{
+  "id": "FOUR-FIRMS",
+  "broken": true,
+  "break_type": "several",
+  "expected_rule": "R4",
+  "expected_status": "HOLD"
+}

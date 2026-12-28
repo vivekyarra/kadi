@@ -1,0 +1,620 @@
+{
+ "note": "Answers read by eye from the documents before the reader was run on them. null = not printed. ? = not scored because the page is ambiguous, handwritten or was not fully viewed. | separates acceptable printed alternatives. The PDFs are not redistributed.",
+ "documents": [
+  {
+   "id": "PG-CW-325",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA13-06-171.pdf",
+   "sha256": "796e241cd9f221a24e1b5d1be005924ced485f21ae813b82613b04176dd361b5",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "130300462",
+    "made_on": "20130204",
+    "expiry": null,
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-326",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-131842577.pdf",
+   "sha256": "84e17e916121bc8b66e311d8e7423383f1b4d2ec4b17387d1b9d2a5ca3e4080a",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "131842577",
+    "made_on": "20130703",
+    "expiry": null,
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-327",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-132954161.pdf",
+   "sha256": "cf3b06635962030b30ac11101aaac669facf8fb93a1242fe3a9e4729fe04e5ac",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "132954161",
+    "made_on": "20130808",
+    "expiry": null,
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-328",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-133194589.pdf",
+   "sha256": "f23d8f703af85817d9c1ea3f90f64b16bf882a2e97704764362bc9ec69b15046",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "133194589",
+    "made_on": "11/18/2013",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "< 0.001",
+    "eg": "< 0.001"
+   }
+  },
+  {
+   "id": "PG-CW-329",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-133605271.pdf",
+   "sha256": "4f0afb907d5e2be9cdc2c72b87c45fcfefbfbb1e34d501e6de37d76021846adb",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "133605271",
+    "made_on": "1/3/2014",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Not Detected",
+    "eg": "Not Detected"
+   }
+  },
+  {
+   "id": "PG-CW-330",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-140410815.pdf",
+   "sha256": "7cd1bae0ece883fe80b202f4e6086727f27fe96e48fd5ec5ad792e53764f8bb4",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "140410815",
+    "made_on": "2/19/2014",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Not Detected",
+    "eg": "Not Detected"
+   }
+  },
+  {
+   "id": "PG-CW-331",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/131702377.pdf",
+   "sha256": "4a1e11af9b89776f6b77545641c45505a2fef4a52d9f5db7179d356377e1ab62",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "131702377",
+    "made_on": "20130703",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "< 0.001",
+    "eg": "< 0.001"
+   }
+  },
+  {
+   "id": "PG-CW-332",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/131201674.pdf",
+   "sha256": "a73dfc261a95b8081e6a07281c55e7941b3e3150246603ee8d31d8ccc2a02020",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "G23D29E|131201674",
+    "made_on": "04/26/2013",
+    "expiry": "04/26/2015",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-334",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/g23d29e.pdf",
+   "sha256": "0c24faa5ac4d9ba0e9586501af9776928352f599dda2af2cefbcad85e66458af",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "G23D29E",
+    "made_on": "04/26/2013",
+    "expiry": "04/26/2015",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-335",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/130140172.pdf",
+   "sha256": "342aced387a61e82f327401daa3a9dd9a19fe4c89243439682ad88e7db36da04",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "130140172",
+    "made_on": "20130124",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-336",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/20120913084152082.pdf",
+   "sha256": "79d8f400aa18ca27d1ec1b760765d8f8b5824357275848ab7481638676033373",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "?",
+    "made_on": "20120907",
+    "expiry": "?",
+    "retest_date": "?",
+    "deg": "?",
+    "eg": "?"
+   }
+  },
+  {
+   "id": "PG-CW-337",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-W10244U.pdf",
+   "sha256": "49f3c026b55806da65f3748ce755e8c07a831f35cccaecd777f73320e2d47dd3",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "W10244U",
+    "made_on": "DEC. 04, 2013",
+    "expiry": "DEC. 04, 2015",
+    "retest_date": null,
+    "deg": "LT 1.0",
+    "eg": "LT 1.0"
+   }
+  },
+  {
+   "id": "PG-CW-338",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-4241.pdf",
+   "sha256": "8cfb98df8c48971d45a4f529586b49b16e9f5942ba6dce5c73e20b95a7a7a1ac",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "14-176-08",
+    "made_on": "06/25/2014",
+    "expiry": "06/25/2016",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-339",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-1412803.pdf",
+   "sha256": "2b6bfe4453c9c2d7545fd58dddaa317e5b69fb5d08e661183743cb16efc3e66c",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "14-128-03",
+    "made_on": "05/08/14",
+    "expiry": "05/08/16",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-340",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-1420306.pdf",
+   "sha256": "4d9b618d2e044b37a3b406b2cfa8d6acb2faa87680e4674198dfe8a7cb2eddb4",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "14-203-06",
+    "made_on": "07/22/2014",
+    "expiry": "07/22/2016",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-341",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-1421803.pdf",
+   "sha256": "808f4875e4bf7274466e5f75f72b437dea875b5519ac661ab3303c0936f50f08",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "14-218-03",
+    "made_on": "08/06/2014",
+    "expiry": "08/06/2016",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-342",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA%20PG-141182047.pdf",
+   "sha256": "b52f69880236f8bf58f2526a158e83b24d88b9199452befaada0bac6bd807801",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "141182047",
+    "made_on": "?",
+    "expiry": null,
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-343",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA%20PG-142614275.pdf",
+   "sha256": "3ad3b8afefb23e107f30f09fc829dc7642321d3ada5ef11a6dac5ced33f5a094",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "142614275",
+    "made_on": "9/18/2014",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "< 0.001",
+    "eg": "< 0.001"
+   }
+  },
+  {
+   "id": "PG-CW-344",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA%20PG-142894741.pdf",
+   "sha256": "aa7621a78287f7c3503c23881e2fd09fb457dfbc48d4dab36e881b5e2f59e527",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "142894741",
+    "made_on": "10/28/14",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-345",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA%20PG-15-02062%20.pdf",
+   "sha256": "7bb4b9641a2d271e5397acb0b7027a63ee1c65fc26433d94ea571a0a073f20c4",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "BL41117515",
+    "made_on": "20141116",
+    "expiry": "20161116",
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-346",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA%20PG-15-02154%20.pdf",
+   "sha256": "87406a977cbb409cd629764362dc230169ea25ffbf16f5323c89e403af2a5da1",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "BL50213524",
+    "made_on": "20150213",
+    "expiry": "20170213",
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-347",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-14-12146%20PG.pdf",
+   "sha256": "405bfe3a0d9e89aff8035f45b64e9349d1b77646a46802ceb8ff42225b8a34bf",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "?",
+    "made_on": "APR.10.2014",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-348",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-14-12146.pdf",
+   "sha256": "a3f893f9535ccb5a455dc39148b767d95b9daba59ad8cee7c835fbe7dfa3c741",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "?",
+    "made_on": "JUL.11.2014",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-349",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-19320493.pdf",
+   "sha256": "335e5e468e2924958a182ff583e0224ac2605acea1f825f515a840f0cd3b6653",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "?",
+    "made_on": "MAR.20.2014",
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-350",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-15-06097.pdf",
+   "sha256": "41ce5daf44113b1a9eb3a2d42a090b23d7e815f54b0da2a9ee64d35ede7b2aaf",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "?",
+    "made_on": null,
+    "expiry": null,
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-351",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-bl50213524ps-1.pdf",
+   "sha256": "83f04a2c4968f02d6ef42fdc32781c4cb881c682098203a78da050b317a4c554",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "BL50213524",
+    "made_on": "20150213",
+    "expiry": "20170213",
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-CW-352",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA%20PG-151382252.pdf",
+   "sha256": "59bb37a410b05350e3e4a1a2deedd392fdf409afc0b6085f4ce009b692e0841b",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "151382252",
+    "made_on": "05/08/2015",
+    "expiry": "05/08/2017",
+    "retest_date": null,
+    "deg": "< 0.001",
+    "eg": "< 0.001"
+   }
+  },
+  {
+   "id": "PG-CW-353",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-152303713.pdf",
+   "sha256": "b99cf8910e40fa7b48899eeb663286de8dfca7bd6344d64941fceb1c7f9625c5",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "152303713",
+    "made_on": "08/07/2015",
+    "expiry": "08/06/2017",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-354",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-152924521.pdf",
+   "sha256": "b2a30245b086adc87c84518c34de44ffa1eb4c3ba8a7706e592ac21695e0192e",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "152924521",
+    "made_on": "09302015",
+    "expiry": "09292017",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-CW-355",
+   "url": "https://www.chemworld.com/v/vspfiles/assets/images/COA-PG-153174954.pdf",
+   "sha256": "9d8e92154d96f69d479b34d9ddb8cd8b4e0a3f8c3a1bc5b824a259611eab8c12",
+   "kind": "scan",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "153174954",
+    "made_on": "11/13/2015",
+    "expiry": "11/12/2017",
+    "retest_date": null,
+    "deg": "Pass",
+    "eg": "Pass"
+   }
+  },
+  {
+   "id": "PG-FI-233572",
+   "url": "https://assets.fishersci.com/TFS-Assets/certificate/bFJqTzNGaGhOQlFNZnljZ0JobUxvdz09/COA/COA_P3554_233572_1.pdf",
+   "sha256": "929ce41242328ddcc4728e006426800f54243a6bd0312d98a6933960d430cffd",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "233572",
+    "made_on": null,
+    "expiry": null,
+    "retest_date": "Dec/2026",
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-FI-255660",
+   "url": "https://assets.fishersci.com/api/ecertificate/db457dc3-8dfe-4422-be23-45d4b2e37686",
+   "sha256": "028124e3f9389306c18c2482eb07b5b48e3dad8d6fb439cacbda2914c80481b4",
+   "kind": "digital",
+   "seen_during_development": true,
+   "answers": {
+    "batch": "255660",
+    "made_on": null,
+    "expiry": null,
+    "retest_date": "19/Oct/2028",
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-LA-5001135",
+   "url": "https://www.laballey.com/attachment/propylene-glycol-99-5_COA_2776_5001135-1-1.pdf.pdf",
+   "sha256": "21ea63a45e4d6da0aa0e8a4ce97d05cc28b9187b839345d26db149d5e4b6f048",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "5001135/1.1",
+    "made_on": "01/22/2025",
+    "expiry": "01/21/2027",
+    "retest_date": null,
+    "deg": "<0.10",
+    "eg": "<0.10"
+   }
+  },
+  {
+   "id": "PG-LA-5001227",
+   "url": "https://www.laballey.com/attachment/propylene-glycol-99-5_COA_3070_5001227-1-1.pdf.pdf",
+   "sha256": "1fc44c4a0c8c480213a71ae132c081d8d862250603d62d0cfbb9636f36b660fb",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "5001227/1.1",
+    "made_on": "01/26/2025",
+    "expiry": "01/25/2027",
+    "retest_date": null,
+    "deg": "<0.10|<0.001",
+    "eg": "<0.10|<0.001"
+   }
+  },
+  {
+   "id": "PG-LA-5001389",
+   "url": "https://www.laballey.com/attachment/propylene-glycol-99-5_COA_3765_5001389-5-1.pdf.pdf",
+   "sha256": "7aa24466f67edc2d4bd1e5a1e7c29866959687e64333215be460d49119f3d790",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "5001389/5.1",
+    "made_on": "04/09/2025",
+    "expiry": "04/08/2029",
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-LA-5001480-11",
+   "url": "https://www.laballey.com/attachment/propylene-glycol-99-5_COA_4269_5001480-1-1.pdf.pdf",
+   "sha256": "1b22f04ee6757a36cc92711169cd202bfb672e8174e9e4f79edc4782c7f27e42",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "5001480/1.1",
+    "made_on": "05/22/2025",
+    "expiry": "05/21/2027",
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-LA-5001480-12",
+   "url": "https://www.laballey.com/attachment/propylene-glycol-99-5_COA_4290_5001480-1-2.pdf.pdf",
+   "sha256": "be1e91f54483db9e16a59bd01a1c064ca17a5fa05dfefb68704d088dc5888aab",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "5001480/1.2",
+    "made_on": "06/12/2025",
+    "expiry": "06/11/2027",
+    "retest_date": null,
+    "deg": null,
+    "eg": null
+   }
+  },
+  {
+   "id": "PG-AV-2",
+   "url": "https://digitalassets.avantorsciences.com/adaptivemedia/rendition?clid=SAPDAM&id=059df2a4ff21827db19c2d2d3ce00a0be29a379c&prid=original&vid=c8efc1a2c11fc4c0257051c3949ad84d646f898c",
+   "sha256": "e671f64d3fd3b4119fb1151420dae6ab9e5d7246d4c1c98529bbc1a338628ca7",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "0000149948",
+    "made_on": "2016/06/28",
+    "expiry": null,
+    "retest_date": "2021/06/27",
+    "deg": "< 0.10|< 0.1",
+    "eg": "< 0.10|< 0.1"
+   }
+  },
+  {
+   "id": "PG-AV-25G0861052",
+   "url": "https://digitalassets.avantorsciences.com/adaptivemedia/rendition?clid=SAPDAM&id=48c05ec43aae895620024d35470e69808cef9adf&prid=original&vid=48c05ec43aae895620024d35470e69808cef9adf",
+   "sha256": "6fd1df6f02bd9217d4fd344c14079cbe9bf3ec7301eda49bb1e29e89c7e2fe6a",
+   "kind": "digital",
+   "seen_during_development": false,
+   "answers": {
+    "batch": "25G0861052",
+    "made_on": "2025-04-02",
+    "expiry": "2027-04-02",
+    "retest_date": null,
+    "deg": "<0.10 %|<0.1 %",
+    "eg": "<0.10 %|<0.1 %|<620 ppm"
+   }
+  },
+  {
+   "id": "PG-AV-23B2361020",
+   "url": "https://documents.thermofisher.com/TFS-Assets%2FBPD%2Fcertificate%2FCertificate-of-Analysis%2F9403.CoA.pdf",
+   "sha256": "6ef96aa854e942d227afdfb23a434928701f326e96c3a88c600d66930b337d6f",
+   "kind": "digital",
+   "seen_during_development": true,
+   "answers": {
+    "batch": "23B2361020",
+    "made_on": "2022-10-16",
+    "expiry": "2023-10-16",
+    "retest_date": null,
+    "deg": "< 0.10 %|< 0.1 %",
+    "eg": "< 0.10 %|< 0.1 %|<620 ppm"
+   }
+  },
+  {
+   "id": "PG-AV-0000183531",
+   "url": "https://documents.thermofisher.com/TFS-Assets%2FBPD%2Fcertificate%2FCertificate-of-Analysis%2F9403-QM.CoA.pdf",
+   "sha256": "5d02a626e9709c5d7bfc5056a1e62a71d3b746e6b2980d8b64558c1cc4e4dbbc",
+   "kind": "digital",
+   "seen_during_development": true,
+   "answers": {
+    "batch": "0000183531",
+    "made_on": "2017/02/09",
+    "expiry": null,
+    "retest_date": "2022/02/08",
+    "deg": "< 0.10|< 0.1",
+    "eg": "< 0.10|< 0.1|<620"
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><title>Kadi write-up</title><style>@page{size:A4;margin:15mm 16mm}body{font:10.2pt/1.42 "Segoe UI",Arial,sans-serif;color:#182c29}h1{font:600 21pt/1.1 Georgia,serif;margin:0 0 2mm}h2{font-size:11.5pt;margin:4mm 0 1mm;color:#246455}p{margin:0 0 2mm}table{border-collapse:collapse;width:100%;margin:1.5mm 0 2.5mm;font-size:9pt}td,th{border-bottom:1px solid #cdd7cf;padding:1.1mm 1.5mm;text-align:left;vertical-align:top}th{background:#eef2e8}ul{margin:0 0 2mm;padding-left:5mm}</style>
+<h1>Kadi: the certificate was real. Was the drum?</h1>
+<p>Track 4. Reader: Patram 1.5 7B. All test packets are synthetic and all firms are invented.</p>
+<h2>Problem</h2>
+<p>Medicine ingredients pass through traders who may open, split and repack a drum. The certificate can be genuine while the drum is not the one it describes. In the 2025 Coldrif case, Reuters reported that a sealed 215 kg drum was repacked and 50 kg reached the syrup maker unsealed, through firms without drug licences. At least 24 children died. How contamination happened is not established. Small factories check these papers by hand, and existing tools mostly check the certificate itself.</p>
+<h2>What Kadi does</h2>
+<p>Kadi reads the whole delivery packet, rebuilds each hand-off from maker to factory, and names the link that breaks. It returns HOLD, NEEDS A PERSON, or CHAIN COMPLETE: now do the lab test. It never says "safe".</p>
+<h2>How Patram is used</h2>
+<ul><li><b>One call per page</b> returns every field, with <code>NOT_ON_PAGE</code> or <code>UNREADABLE</code> instead of a guess.</li>
+<li><b>Kadi Proof</b> asks Patram again about the same printed row after we hide the value, change it, enlarge it, or hide something unrelated. An answer that survives being hidden, or does not follow the change, is not accepted.</li>
+<li><b>Plain code decides.</b> Fifteen rules cover the original maker, batch changes, repacking, licences, quantities, DEG and EG results, seals, dates and grades.</li></ul>
+<h2>Results on scanned, held-out packets</h2>
+{{MAIN}}
+<p>Pages were turned into images, tilted, blurred and compressed, so no reader could use a PDF text layer. Clean and broken packets alternate and break types rotate. No person confirmed any value.</p>
+<h2>Results on 41 real, public certificates</h2>
+{{REAL}}
+<p>We wrote the answers by eye before running the reader. The fixes used these same documents, so only the first-contact column is an unseen score. While reading them we noticed two things. In 12 of the 40 we could check, the published file shows no DEG result by name; some may cover it on an unpublished page or under a general identification test. And two public copies of one certificate differ: batch, seals, results and signature match, but one names the maker, while the other does not and carries an extra lot number. That can be ordinary relabelling, and it is also the gap Kadi exists to show.</p>
+<h2>Patram checks</h2>
+{{PATRAM}}
+<h2>Precision, speed and cost</h2>
+{{PRECISION}}
+<p>{{COST}}</p>
+<h2>What the first build got wrong</h2>
+<p>An outside check found that our first version read almost nothing from real certificates, treated ordinary dates such as 01/10/2026 as errors, missed a passed retest date, and ignored 162 kg lost during repacking. Its own tests had passed because they used one tidy layout. We fixed each case and kept it as a test. With perfect readings, the rules find {{LOGIC}} planted breaks and hold {{HELD}} clean packets.</p>
+<h2>Limits</h2>
+<p>A complete, consistent forgery can pass. Kadi Proof shows a value came from the page, not that every character is right. Packets are synthetic, limits and licence rules need expert approval, and no factory has used Kadi yet.</p>
+<h2>Next</h2>
+<p>Run Kadi beside one syrup maker's existing checks, have a quality expert approve the rules, then let suppliers record each hand-off when it happens. Every verified hand-off makes the next check easier.</p>

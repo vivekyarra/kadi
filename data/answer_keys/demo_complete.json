@@ -1,0 +1,12 @@
+{
+  "id": "KADI-9000",
+  "split": "development",
+  "supplier_id": 23,
+  "layout_id": 0,
+  "broken": false,
+  "valid_repack": false,
+  "break_type": null,
+  "expected_rule": null,
+  "expected_status": "CHAIN AND TEST COMPLETE",
+  "removed_document_ids": []
+}

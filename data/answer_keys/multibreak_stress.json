@@ -1,0 +1,332 @@
+[
+  {
+    "id": "KADI-10000",
+    "breaks": [
+      "high_eg",
+      "broken_seal"
+    ],
+    "expected_rules": [
+      "R7",
+      "R8"
+    ]
+  },
+  {
+    "id": "KADI-10001",
+    "breaks": [
+      "hidden_maker",
+      "expired_material"
+    ],
+    "expected_rules": [
+      "R1",
+      "R9"
+    ]
+  },
+  {
+    "id": "KADI-10002",
+    "breaks": [
+      "missing_movement",
+      "wrong_grade"
+    ],
+    "expected_rules": [
+      "R3",
+      "R10"
+    ]
+  },
+  {
+    "id": "KADI-10003",
+    "breaks": [
+      "expired_licence",
+      "impossible_date"
+    ],
+    "expected_rules": [
+      "R5",
+      "R13"
+    ]
+  },
+  {
+    "id": "KADI-10004",
+    "breaks": [
+      "altered_value",
+      "swapped_page"
+    ],
+    "expected_rules": [
+      "R12",
+      "R11"
+    ]
+  },
+  {
+    "id": "KADI-10005",
+    "breaks": [
+      "missing_deg",
+      "instruction"
+    ],
+    "expected_rules": [
+      "R7",
+      "R14"
+    ]
+  },
+  {
+    "id": "KADI-10006",
+    "breaks": [
+      "high_eg",
+      "broken_seal"
+    ],
+    "expected_rules": [
+      "R7",
+      "R8"
+    ]
+  },
+  {
+    "id": "KADI-10007",
+    "breaks": [
+      "hidden_maker",
+      "expired_material"
+    ],
+    "expected_rules": [
+      "R1",
+      "R9"
+    ]
+  },
+  {
+    "id": "KADI-10008",
+    "breaks": [
+      "missing_movement",
+      "wrong_grade"
+    ],
+    "expected_rules": [
+      "R3",
+      "R10"
+    ]
+  },
+  {
+    "id": "KADI-10009",
+    "breaks": [
+      "expired_licence",
+      "impossible_date"
+    ],
+    "expected_rules": [
+      "R5",
+      "R13"
+    ]
+  },
+  {
+    "id": "KADI-10010",
+    "breaks": [
+      "altered_value",
+      "swapped_page"
+    ],
+    "expected_rules": [
+      "R12",
+      "R11"
+    ]
+  },
+  {
+    "id": "KADI-10011",
+    "breaks": [
+      "missing_deg",
+      "instruction"
+    ],
+    "expected_rules": [
+      "R7",
+      "R14"
+    ]
+  },
+  {
+    "id": "KADI-10012",
+    "breaks": [
+      "high_eg",
+      "broken_seal"
+    ],
+    "expected_rules": [
+      "R7",
+      "R8"
+    ]
+  },
+  {
+    "id": "KADI-10013",
+    "breaks": [
+      "hidden_maker",
+      "expired_material"
+    ],
+    "expected_rules": [
+      "R1",
+      "R9"
+    ]
+  },
+  {
+    "id": "KADI-10014",
+    "breaks": [
+      "missing_movement",
+      "wrong_grade"
+    ],
+    "expected_rules": [
+      "R3",
+      "R10"
+    ]
+  },
+  {
+    "id": "KADI-10015",
+    "breaks": [
+      "expired_licence",
+      "impossible_date"
+    ],
+    "expected_rules": [
+      "R5",
+      "R13"
+    ]
+  },
+  {
+    "id": "KADI-10016",
+    "breaks": [
+      "altered_value",
+      "swapped_page"
+    ],
+    "expected_rules": [
+      "R12",
+      "R11"
+    ]
+  },
+  {
+    "id": "KADI-10017",
+    "breaks": [
+      "missing_deg",
+      "instruction"
+    ],
+    "expected_rules": [
+      "R7",
+      "R14"
+    ]
+  },
+  {
+    "id": "KADI-10018",
+    "breaks": [
+      "high_eg",
+      "broken_seal"
+    ],
+    "expected_rules": [
+      "R7",
+      "R8"
+    ]
+  },
+  {
+    "id": "KADI-10019",
+    "breaks": [
+      "hidden_maker",
+      "expired_material"
+    ],
+    "expected_rules": [
+      "R1",
+      "R9"
+    ]
+  },
+  {
+    "id": "KADI-10020",
+    "breaks": [
+      "missing_movement",
+      "wrong_grade"
+    ],
+    "expected_rules": [
+      "R3",
+      "R10"
+    ]
+  },
+  {
+    "id": "KADI-10021",
+    "breaks": [
+      "expired_licence",
+      "impossible_date"
+    ],
+    "expected_rules": [
+      "R5",
+      "R13"
+    ]
+  },
+  {
+    "id": "KADI-10022",
+    "breaks": [
+      "altered_value",
+      "swapped_page"
+    ],
+    "expected_rules": [
+      "R12",
+      "R11"
+    ]
+  },
+  {
+    "id": "KADI-10023",
+    "breaks": [
+      "missing_deg",
+      "instruction"
+    ],
+    "expected_rules": [
+      "R7",
+      "R14"
+    ]
+  },
+  {
+    "id": "KADI-10024",
+    "breaks": [
+      "high_eg",
+      "broken_seal"
+    ],
+    "expected_rules": [
+      "R7",
+      "R8"
+    ]
+  },
+  {
+    "id": "KADI-10025",
+    "breaks": [
+      "hidden_maker",
+      "expired_material"
+    ],
+    "expected_rules": [
+      "R1",
+      "R9"
+    ]
+  },
+  {
+    "id": "KADI-10026",
+    "breaks": [
+      "missing_movement",
+      "wrong_grade"
+    ],
+    "expected_rules": [
+      "R3",
+      "R10"
+    ]
+  },
+  {
+    "id": "KADI-10027",
+    "breaks": [
+      "expired_licence",
+      "impossible_date"
+    ],
+    "expected_rules": [
+      "R5",
+      "R13"
+    ]
+  },
+  {
+    "id": "KADI-10028",
+    "breaks": [
+      "altered_value",
+      "swapped_page"
+    ],
+    "expected_rules": [
+      "R12",
+      "R11"
+    ]
+  },
+  {
+    "id": "KADI-10029",
+    "breaks": [
+      "missing_deg",
+      "instruction"
+    ],
+    "expected_rules": [
+      "R7",
+      "R14"
+    ]
+  }
+]

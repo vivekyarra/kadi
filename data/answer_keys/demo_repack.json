@@ -1,0 +1,12 @@
+{
+  "id": "KADI-9003",
+  "split": "test",
+  "supplier_id": 109,
+  "layout_id": 7,
+  "broken": false,
+  "valid_repack": true,
+  "break_type": null,
+  "expected_rule": null,
+  "expected_status": "CHAIN COMPLETE: now do the lab test",
+  "removed_document_ids": []
+}

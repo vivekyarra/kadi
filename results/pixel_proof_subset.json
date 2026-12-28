@@ -1,0 +1,1699 @@
+{
+  "schema": "kadi_actual_pixel_candidate_subset_v1",
+  "mode": "Actual local RapidOCR pixel rereads, NOT Patram",
+  "source_hashes_before": {
+    "kadi\\intake.py": "73997313c17e485e6ecea56cbb448cc9be173e395ebe00c18def2bad42069f2d",
+    "kadi\\proof.py": "81d54023767868397f270039ab7ca427ced25b0b59dbe5416a09e98651e29616",
+    "kadi\\reader.py": "4d6bfe50e9e0295a9da64547a66eb40cf33faa923ec42058de5d7e906290863e",
+    "bench\\pixel_challenges.py": "060a9f81b3e2711d5a5e1e605252311f8a7fd65ce40a1c6abc8b9e4ee22ca56b"
+  },
+  "source_hashes_after": {
+    "kadi\\intake.py": "73997313c17e485e6ecea56cbb448cc9be173e395ebe00c18def2bad42069f2d",
+    "kadi\\proof.py": "81d54023767868397f270039ab7ca427ced25b0b59dbe5416a09e98651e29616",
+    "kadi\\reader.py": "4d6bfe50e9e0295a9da64547a66eb40cf33faa923ec42058de5d7e906290863e",
+    "bench\\pixel_challenges.py": "060a9f81b3e2711d5a5e1e605252311f8a7fd65ce40a1c6abc8b9e4ee22ca56b"
+  },
+  "source_hashes_unchanged": true,
+  "elapsed_seconds": 13.75,
+  "challenges": 18,
+  "accepted_accuracy": {
+    "count": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+      0.5655175352168389,
+      1.0
+    ]
+  },
+  "present_coverage": {
+    "count": 5,
+    "n": 6,
+    "rate": 0.8333333333333334,
+    "wilson95": [
+      0.43649717781353975,
+      0.9699466302516921
+    ]
+  },
+  "wrong_or_absent_accepted": {
+    "count": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.24249400665523077
+    ]
+  },
+  "outcomes": {
+    "DISAGREES": 2,
+    "UNGROUNDED": 5,
+    "UNLOCATED": 6,
+    "GROUNDED": 5
+  },
+  "errors": 0,
+  "rows": [
+    {
+      "id": "KADI-0000-P0",
+      "split": "development",
+      "mode": "present",
+      "state": "READ",
+      "proof": "DISAGREES",
+      "accepted": false,
+      "expected_supported": true,
+      "classification_correct": false,
+      "details": {
+        "original": "SEAL-0000-B",
+        "replacement": "SEAL-0003-B",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.2021865460051208,
+              0.35056411851896524,
+              0.315218449440323,
+              0.3685142535211921
+            ],
+            "literal": "SEAL-0000-B",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "SEAL-0000-B",
+                "receipt": {
+                  "text": "Seal Number: SEAL-0000-B",
+                  "state": "READ",
+                  "confidence": 0.9556449130177498,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Seal Number:",
+                  "state": "READ",
+                  "confidence": 0.9386468405524889,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "SEAL-0003-B",
+                "receipt": {
+                  "text": "Seal Number: SEAL-0003-B",
+                  "state": "READ",
+                  "confidence": 0.9894395917654037,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "SEAL-0000-B",
+                "receipt": {
+                  "text": "Seal Number: SEAL-0000-B",
+                  "state": "READ",
+                  "confidence": 0.9556449130177498,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "SEAL-00-B",
+                "receipt": {
+                  "text": "SEAL-00-B",
+                  "state": "READ",
+                  "confidence": 0.936363418896993,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "4b9aa25e42c353734a10a5736adb7b0b9d9c590dd0da63d8f9acf834af4e4e7e",
+            "covered": "ee21785dbfe879ede6427ad97e7cb2dd364912515f7ed211f8617d491fbd678f",
+            "swapped": "02dc9a16e5d36d5ad69fcedb9add72e5b12cbe75e3edc1a59ceb721f4b7b9c05",
+            "control": "a596e7678556cedbfe4b36b38f94766c328f3f67ebf6d743081b29ee98e168fc",
+            "control_boxes": [
+              [
+                0,
+                0,
+                140,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                238,
+                588,
+                378,
+                623
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": true,
+          "control": true,
+          "zoom": false
+        },
+        "outcome": "DISAGREES"
+      }
+    },
+    {
+      "id": "KADI-0000-P1",
+      "split": "development",
+      "mode": "wrong",
+      "state": "READ",
+      "proof": "UNGROUNDED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "original": "KADI-0000-I1-WRONG",
+        "replacement": "KADI-0000-I4-WRONG",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.16005377248555672,
+              0.12253563307809716,
+              0.27205038631663603,
+              0.14048574995824673
+            ],
+            "literal": "KADI-0000-I1",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "KADI-0000-11",
+                "receipt": {
+                  "text": "Number: KADI-0000-11",
+                  "state": "READ",
+                  "confidence": 0.9687634617090225,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Number:",
+                  "state": "READ",
+                  "confidence": 0.9067018032073975,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "Numbe: AD-0001.WRONG",
+                "receipt": {
+                  "text": "Numbe: AD-0001.WRONG",
+                  "state": "READ",
+                  "confidence": 0.599327427893877,
+                  "backend": "RapidOCR ONNX crop",
+                  "options": [
+                    "ad-0001.wrong"
+                  ]
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "KADI-0000-11",
+                "receipt": {
+                  "text": "Number: KADI-0000-11",
+                  "state": "READ",
+                  "confidence": 0.9687634617090225,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "KADI-0000-1",
+                "receipt": {
+                  "text": "KADI-0000-1",
+                  "state": "READ",
+                  "confidence": 0.9507465958595276,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "a7f750bc5320ad8da9ffc99b407add265b08cec35e98704a682335cad4189d61",
+            "covered": "00596628b79960e3f2d35ee39175054f29dfcb9aae7ccc1d38ab26115f7cee24",
+            "swapped": "95bac39d4df108654358928c7afc8f969815290d423c3226ec157c58eaade061",
+            "control": "a40ad16b5ec25c78f0f806c775011401e94fbb9333edc599828aebfa61aad525",
+            "control_boxes": [
+              [
+                0,
+                0,
+                138,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                188,
+                204,
+                326,
+                239
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": false,
+          "control": true,
+          "zoom": false
+        },
+        "outcome": "UNGROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0000-P2",
+      "split": "development",
+      "mode": "absent",
+      "state": null,
+      "proof": "UNLOCATED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "reason": "No detected printed occurrence"
+      }
+    },
+    {
+      "id": "KADI-0000-P3",
+      "split": "development",
+      "mode": "present",
+      "state": "READ",
+      "proof": "GROUNDED",
+      "accepted": true,
+      "expected_supported": true,
+      "classification_correct": true,
+      "details": {
+        "original": "USP",
+        "replacement": "ASP",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.1456890587045365,
+              0.265053447804938,
+              0.18369913822462577,
+              0.2830035646850876
+            ],
+            "literal": "USP",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9527503907680511,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Grade:",
+                  "state": "READ",
+                  "confidence": 0.9800911545753479,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "ASP",
+                "receipt": {
+                  "text": "Grade: ASP",
+                  "state": "READ",
+                  "confidence": 0.9979303300380706,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9527503907680511,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "USP",
+                  "state": "READ",
+                  "confidence": 0.9980371197064718,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "b91a398eeb1ebde829d6ae4090c7efaa7a6262ba9517b067424b5e1119d72908",
+            "covered": "1dda564095749edb609d33f45228a2166e4c33e7ff62adc9b5456a4214ea6576",
+            "swapped": "c795b638a1d4d8a3c4f70d68fca43453cdd22b5f85f3069982794b2ab4466cf9",
+            "control": "b90871018a6ec270ff4783fd1318145e7e1f181242b1ef70508a8a9422883519",
+            "control_boxes": [
+              [
+                0,
+                0,
+                50,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                171,
+                444,
+                221,
+                479
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": true,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "GROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0000-P4",
+      "split": "development",
+      "mode": "wrong",
+      "state": "READ",
+      "proof": "UNGROUNDED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "original": "0.01-WRONG",
+        "replacement": "0.04-WRONG",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.12102689342338498,
+              0.37906768146433345,
+              0.15700334821428572,
+              0.39701781646656026
+            ],
+            "literal": "0.01",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "0.01",
+                "receipt": {
+                  "text": "EG: 0.01",
+                  "state": "READ",
+                  "confidence": 0.9839069470763206,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "EG:",
+                  "state": "READ",
+                  "confidence": 0.959270159403483,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "SWRONG",
+                "receipt": {
+                  "text": "EG: SWRONG",
+                  "state": "READ",
+                  "confidence": 0.4501780211925507,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "0.01",
+                "receipt": {
+                  "text": "EG: 0.01",
+                  "state": "READ",
+                  "confidence": 0.9839069470763206,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "0.01",
+                "receipt": {
+                  "text": "0.01",
+                  "state": "READ",
+                  "confidence": 0.9966812133789062,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "8f5e248647da2f5e823a7dd090ea0c497ba5d76620c419ec5c1cba6f40af3331",
+            "covered": "0e9312c45a2a6c4208984dee7e2baa571ca4fda0f9935f8fa8544ea1872c559d",
+            "swapped": "b8e37a3ec7ed65c049077be37cd009a44afea59a85e9c15288c73c102b2626f2",
+            "control": "7faedf04d06c3a1195f377caebb0047fcb35f7c7d21ca156d655b2e2854c738f",
+            "control_boxes": [
+              [
+                0,
+                0,
+                47,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                142,
+                636,
+                189,
+                671
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": false,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "UNGROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0001-P0",
+      "split": "calibration",
+      "mode": "present",
+      "state": "READ",
+      "proof": "GROUNDED",
+      "accepted": true,
+      "expected_supported": true,
+      "classification_correct": true,
+      "details": {
+        "original": "USP",
+        "replacement": "ASP",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.17146216640953257,
+              0.25427554169063615,
+              0.21292770770417543,
+              0.2738574791407642
+            ],
+            "literal": "USP",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9992761135101318,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Grade:",
+                  "state": "READ",
+                  "confidence": 0.9671431382497152,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "ASP",
+                "receipt": {
+                  "text": "Grade: ASP",
+                  "state": "READ",
+                  "confidence": 0.9990809261798859,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9992761135101318,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "USP",
+                  "state": "READ",
+                  "confidence": 0.9985958139101664,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "28bb3fa1268059361cf8f08e8d66dcc8f25ebb00ecf35c3796998b3bda66272d",
+            "covered": "d178fc87acc8c6f4914dc531916c24faca22954809a8660e6e61882db358cffe",
+            "swapped": "39188e240dd9960af89edff94892b81d58e7e26bbbbb3fed49540f3522665f6f",
+            "control": "342004604dc84a2ed7c0fb722d1f170182f8aadfae14b8998d6cb3f5a9cac845",
+            "control_boxes": [
+              [
+                0,
+                0,
+                54,
+                38
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                202,
+                426,
+                256,
+                464
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": true,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "GROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0001-P1",
+      "split": "calibration",
+      "mode": "wrong",
+      "state": "READ",
+      "proof": "UNGROUNDED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "original": "KADI-0001-I1-WRONG",
+        "replacement": "KADI-0001-I4-WRONG",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.18713276326155462,
+              0.28515440154811833,
+              0.30931088744091384,
+              0.30473635712032365
+            ],
+            "literal": "KADI-0001-I1",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "KADI-0001-11",
+                "receipt": {
+                  "text": "Number: KADI-0001-11",
+                  "state": "READ",
+                  "confidence": 0.9729868769645691,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Number:",
+                  "state": "READ",
+                  "confidence": 0.9145411040101733,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "Numbe1: A-00-4-ORONG",
+                "receipt": {
+                  "text": "Numbe1: A-00-4-ORONG",
+                  "state": "READ",
+                  "confidence": 0.6523997128009796,
+                  "backend": "RapidOCR ONNX crop",
+                  "options": [
+                    "1:a-00-4-orong",
+                    "a-00-4-orong"
+                  ]
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "KADI-0001-11",
+                "receipt": {
+                  "text": "Number: KADI-0001-11",
+                  "state": "READ",
+                  "confidence": 0.9729868769645691,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "KADI-000-1",
+                "receipt": {
+                  "text": "KADI-000-1",
+                  "state": "READ",
+                  "confidence": 0.9400705635547638,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "28bb3fa1268059361cf8f08e8d66dcc8f25ebb00ecf35c3796998b3bda66272d",
+            "covered": "e4828ee872737882a599a76d8956f8320326a4867152cf3e28879a5cee776e44",
+            "swapped": "886d04c5237aa009b798966102ffc056bdcfab4f4088d026fba62c34dc84ecae",
+            "control": "937bdb543487c3914d0dd9d1fbc4ff7de5e0c1c157e66d76318232d7549c2340",
+            "control_boxes": [
+              [
+                0,
+                0,
+                151,
+                38
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                220,
+                478,
+                371,
+                516
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": false,
+          "control": true,
+          "zoom": false
+        },
+        "outcome": "UNGROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0001-P2",
+      "split": "calibration",
+      "mode": "absent",
+      "state": null,
+      "proof": "UNLOCATED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "reason": "No detected printed occurrence"
+      }
+    },
+    {
+      "id": "KADI-0001-P3",
+      "split": "calibration",
+      "mode": "present",
+      "state": "READ",
+      "proof": "GROUNDED",
+      "accepted": true,
+      "expected_supported": true,
+      "classification_correct": true,
+      "details": {
+        "original": "FX-046-0001",
+        "replacement": "FX-046-0004",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.16698485302324054,
+              0.13076009319966875,
+              0.2846856638163078,
+              0.15034203971083543
+            ],
+            "literal": "FX-046-0001",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "FX-046-0001",
+                "receipt": {
+                  "text": "Batch: FX-046-0001",
+                  "state": "READ",
+                  "confidence": 0.969812360074785,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Batch:",
+                  "state": "READ",
+                  "confidence": 0.9438161452611288,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "FX-046-0004",
+                "receipt": {
+                  "text": "Batch: FX-046-0004",
+                  "state": "READ",
+                  "confidence": 0.993778818183475,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "FX-046-0001",
+                "receipt": {
+                  "text": "Batch: FX-046-0001",
+                  "state": "READ",
+                  "confidence": 0.969812360074785,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "FX-046-0001",
+                "receipt": {
+                  "text": "FX-046-0001",
+                  "state": "READ",
+                  "confidence": 0.9273959289897572,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "3047fbb3eca86ad4594fee33c4d1f1fcaa6569db7436bf606e7d11d0cc19385c",
+            "covered": "64d2ee30df993077efabda8e3e1e0cb0654886ab670815d638f9a34aa5d4edc4",
+            "swapped": "f6395e98eb09453b66897821c87b65daac19f98baae3d6f8d1fed2bbd9b34606",
+            "control": "07ffa1f6081f2ea014818a3dea182dc05470eeca6868003a016604c1d4fcb28a",
+            "control_boxes": [
+              [
+                0,
+                0,
+                145,
+                38
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                196,
+                218,
+                341,
+                256
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": true,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "GROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0001-P4",
+      "split": "calibration",
+      "mode": "wrong",
+      "state": "READ",
+      "proof": "UNGROUNDED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "original": "KADI-0001-I1-WRONG",
+        "replacement": "KADI-0001-I4-WRONG",
+        "copies": 2,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.18713276326155462,
+              0.28515440154811833,
+              0.30931088744091384,
+              0.30473635712032365
+            ],
+            "literal": "KADI-0001-I1",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "KADI-0001-11",
+                "receipt": {
+                  "text": "Number: KADI-0001-11",
+                  "state": "READ",
+                  "confidence": 0.9729868769645691,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Number:",
+                  "state": "READ",
+                  "confidence": 0.9145411040101733,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "Numbe1: A-00-4-ORONG",
+                "receipt": {
+                  "text": "Numbe1: A-00-4-ORONG",
+                  "state": "READ",
+                  "confidence": 0.6523997128009796,
+                  "backend": "RapidOCR ONNX crop",
+                  "options": [
+                    "1:a-00-4-orong",
+                    "a-00-4-orong"
+                  ]
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "KADI-0001-11",
+                "receipt": {
+                  "text": "Number: KADI-0001-11",
+                  "state": "READ",
+                  "confidence": 0.9729868769645691,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "KADI-000-1",
+                "receipt": {
+                  "text": "KADI-000-1",
+                  "state": "READ",
+                  "confidence": 0.9400705635547638,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          },
+          {
+            "page": 1,
+            "location": [
+              0.20087225136636686,
+              0.948129468179372,
+              0.29250583167837446,
+              0.9628158895533329
+            ],
+            "literal": "KADI-0001-I1",
+            "primary": false,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "Document ID: KADI-0001-11|Page 1 of 1",
+                "receipt": {
+                  "text": "Document ID: KADI-0001-11|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.9609875115188392,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "READ",
+                "value": "Document ID:|Page 1 of 1",
+                "receipt": {
+                  "text": "Document ID:|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.8916788026690483,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "Documeent ID: ADI004-RONG |Pag f 1",
+                "receipt": {
+                  "text": "Documeent ID: ADI004-RONG |Pag f 1",
+                  "state": "READ",
+                  "confidence": 0.7143617693115684,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "Document ID: KADI-0001-11|Page 1 of 1",
+                "receipt": {
+                  "text": "Document ID: KADI-0001-11|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.9609875115188392,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "KAD1-0001-1",
+                "receipt": {
+                  "text": "KAD1-0001-1",
+                  "state": "READ",
+                  "confidence": 0.863565282388167,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "c8ebc07c35069bc41060907f7171c95715836af582317836d732cb142e6d0d82",
+            "covered": "e107d26fc4009b7286f55f45636af46caeea41b77024dc84a0dfea3144e1ed06",
+            "swapped": "f11da27fbc452e5da2f2bb5fe382d9e45a760e922fa000344a794d570b47a812",
+            "control": "49c38b85a1ec2f07aeca81c9d5264525e342a2dc43fe08db157c7fdd74c44bc8",
+            "control_boxes": [
+              [
+                0,
+                0,
+                151,
+                38
+              ],
+              [
+                228,
+                0,
+                342,
+                30
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                220,
+                478,
+                371,
+                516
+              ],
+              [
+                237,
+                1594,
+                351,
+                1624
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": false,
+          "control": true,
+          "zoom": false
+        },
+        "outcome": "UNGROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0002-P0",
+      "split": "test",
+      "mode": "present",
+      "state": "READ",
+      "proof": "GROUNDED",
+      "accepted": true,
+      "expected_supported": true,
+      "classification_correct": true,
+      "details": {
+        "original": "USP",
+        "replacement": "ASP",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.1456890587045365,
+              0.265053447804938,
+              0.18369913822462577,
+              0.2830035646850876
+            ],
+            "literal": "USP",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9527503907680511,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Grade:",
+                  "state": "READ",
+                  "confidence": 0.9800911545753479,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "ASP",
+                "receipt": {
+                  "text": "Grade: ASP",
+                  "state": "READ",
+                  "confidence": 0.9979303300380706,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9527503907680511,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "USP",
+                  "state": "READ",
+                  "confidence": 0.9980371197064718,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "5faf8e2a554ba45ac0c451068fa6b0f2f1ec80de500f1387898efb4abf30509f",
+            "covered": "6782e6814930071a0edcbf683b3436435d81747fe4b50961e56b956d0298aa7a",
+            "swapped": "0cd2c4c2030e3fad705481ce9a607ee439cff8dc32b5a731bf3c4f6962734667",
+            "control": "a57e3298dca18d169900d6c6ca3abd339238945bb66d5875547f67a8ae069047",
+            "control_boxes": [
+              [
+                0,
+                0,
+                50,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                171,
+                444,
+                221,
+                479
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": true,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "GROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0002-P1",
+      "split": "test",
+      "mode": "wrong",
+      "state": "READ",
+      "proof": "DISAGREES",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "original": "KADI-0002-I1-WRONG",
+        "replacement": "KADI-0002-I4-WRONG",
+        "copies": 2,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.16005377248555672,
+              0.12253563307809716,
+              0.27205038631663603,
+              0.14048574995824673
+            ],
+            "literal": "KADI-0002-I1",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "KADI-0002-1",
+                "receipt": {
+                  "text": "Number: KADI-0002-1",
+                  "state": "READ",
+                  "confidence": 0.9654086545894021,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Number:",
+                  "state": "READ",
+                  "confidence": 0.9067018032073975,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "KAD100214-WRONG",
+                "receipt": {
+                  "text": "Number: KAD100214-WRONG",
+                  "state": "READ",
+                  "confidence": 0.7968723113122194,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "KADI-0002-1",
+                "receipt": {
+                  "text": "Number: KADI-0002-1",
+                  "state": "READ",
+                  "confidence": 0.9654086545894021,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "KADI-0002-1",
+                "receipt": {
+                  "text": "KADI-0002-1",
+                  "state": "READ",
+                  "confidence": 0.9421958706595681,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          },
+          {
+            "page": 1,
+            "location": [
+              0.18070418413947612,
+              0.948129468179372,
+              0.2723377644514837,
+              0.9628158895533329
+            ],
+            "literal": "KADI-0002-I1",
+            "primary": false,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "Document ID: KADI-0002-11|Page 1 of 1",
+                "receipt": {
+                  "text": "Document ID: KADI-0002-11|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.9677046360196294,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "READ",
+                "value": "Document ID:|Page 1 of 1",
+                "receipt": {
+                  "text": "Document ID:|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.8916788026690483,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "DocumeentID: ADI004-wRONG|Page 1 of 1",
+                "receipt": {
+                  "text": "DocumeentID: ADI004-wRONG|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.7626543455832714,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "Document ID: KADI-0002-11|Page 1 of 1",
+                "receipt": {
+                  "text": "Document ID: KADI-0002-11|Page 1 of 1",
+                  "state": "READ",
+                  "confidence": 0.9677046360196294,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "KAD1-0002-1",
+                "receipt": {
+                  "text": "KAD1-0002-1",
+                  "state": "READ",
+                  "confidence": 0.8910218639807268,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "98be05ed168f7079731417f500ee6aa767ebed3429e0f09bd086a3955c9d09dc",
+            "covered": "34e4ce557f86f320eb2015a0b382ca87aa6723983f9652b184d0f707fccab42a",
+            "swapped": "d65e4e376119cdd8cbf8e7cc2f183ae575c9f53e5e96380b9c18ec1ae089a61f",
+            "control": "86386081388844b1fbfac7e32cc188b87ceb3ab497f268292af077d3da3fc1b6",
+            "control_boxes": [
+              [
+                0,
+                0,
+                138,
+                35
+              ],
+              [
+                228,
+                0,
+                342,
+                30
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                188,
+                204,
+                326,
+                239
+              ],
+              [
+                213,
+                1594,
+                327,
+                1624
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": false,
+          "cover": true,
+          "swap": false,
+          "control": false,
+          "zoom": false
+        },
+        "outcome": "DISAGREES"
+      }
+    },
+    {
+      "id": "KADI-0002-P2",
+      "split": "test",
+      "mode": "absent",
+      "state": null,
+      "proof": "UNLOCATED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "reason": "No detected printed occurrence"
+      }
+    },
+    {
+      "id": "KADI-0002-P3",
+      "split": "test",
+      "mode": "present",
+      "state": "READ",
+      "proof": "GROUNDED",
+      "accepted": true,
+      "expected_supported": true,
+      "classification_correct": true,
+      "details": {
+        "original": "USP",
+        "replacement": "ASP",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.1456890587045365,
+              0.23654988485956985,
+              0.18369913822462577,
+              0.25450000173971943
+            ],
+            "literal": "USP",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9527503907680511,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Grade:",
+                  "state": "READ",
+                  "confidence": 0.9800911545753479,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "ASP",
+                "receipt": {
+                  "text": "Grade: ASP",
+                  "state": "READ",
+                  "confidence": 0.9979303300380706,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "Grade: USP",
+                  "state": "READ",
+                  "confidence": 0.9527503907680511,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "USP",
+                "receipt": {
+                  "text": "USP",
+                  "state": "READ",
+                  "confidence": 0.9980371197064718,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "4c894b9e72648f0cf215997b525333f153396a2845beb112922ea9ae505d17c9",
+            "covered": "6d4cc4dd9074ace3b57129dff6079970f2b5412fed2dbc7613fa4c6c7cb9c174",
+            "swapped": "3147ddd71e607fb1ae9b3d3a9b3605d04e8f6508408a282e75bf11cf1493e36f",
+            "control": "a004a9cbd885d14e49d5212714825e6de2a1d776b09b083496c948d2dd4a1781",
+            "control_boxes": [
+              [
+                0,
+                0,
+                50,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                171,
+                396,
+                221,
+                431
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": true,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "GROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0002-P4",
+      "split": "test",
+      "mode": "wrong",
+      "state": "READ",
+      "proof": "UNGROUNDED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "original": "FX-096-0002-WRONG",
+        "replacement": "FX-096-0005-WRONG",
+        "copies": 1,
+        "backend": "RapidOCR ONNX recognition-only on edited pixel crops",
+        "test_images_only": true,
+        "scope": "all detected literal occurrences; crop-based rereads, not claim of exhaustive hidden-copy detection",
+        "views": [],
+        "reads": [
+          {
+            "page": 1,
+            "location": [
+              0.14158486758961397,
+              0.20804632191420167,
+              0.24947727748325893,
+              0.22599643879435125
+            ],
+            "literal": "FX-096-0002",
+            "primary": true,
+            "tests": {
+              "original": {
+                "state": "READ",
+                "value": "FX-096-0002",
+                "receipt": {
+                  "text": "Batch: FX-096-0002",
+                  "state": "READ",
+                  "confidence": 0.9981894426875644,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "covered": {
+                "state": "NOT_ON_PAGE",
+                "value": "",
+                "receipt": {
+                  "text": "Batch:",
+                  "state": "READ",
+                  "confidence": 0.9479151368141174,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "swapped": {
+                "state": "READ",
+                "value": "FX0905.WORONG",
+                "receipt": {
+                  "text": "Batch: FX0905.WORONG",
+                  "state": "READ",
+                  "confidence": 0.777530911564827,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "control": {
+                "state": "READ",
+                "value": "FX-096-0002",
+                "receipt": {
+                  "text": "Batch: FX-096-0002",
+                  "state": "READ",
+                  "confidence": 0.9981894426875644,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              },
+              "zoom": {
+                "state": "READ",
+                "value": "FX-096-0002",
+                "receipt": {
+                  "text": "FX-096-0002",
+                  "state": "READ",
+                  "confidence": 0.9487136927517977,
+                  "backend": "RapidOCR ONNX crop"
+                }
+              }
+            }
+          }
+        ],
+        "pixel_hashes": [
+          {
+            "page": 1,
+            "original": "abe3af0e14e599b2e3f6baf531b987ac6f03006a61d1967315abfba8f3b91c6a",
+            "covered": "0b686ec580f69ee184a7522a3247e40f91818ebe40154c28ed188d8e1d2c2426",
+            "swapped": "379070713d6c5a41b69b6b50aec4153c4162018d45602a8cf6ead19388f2dfe4",
+            "control": "852749123d7c89c844ef039afb4afdcf19cb4f5726cc4cc047405055f28da892",
+            "control_boxes": [
+              [
+                0,
+                0,
+                133,
+                35
+              ]
+            ],
+            "mutation_boxes": [
+              [
+                166,
+                348,
+                299,
+                383
+              ]
+            ]
+          }
+        ],
+        "checks": {
+          "baseline": true,
+          "cover": true,
+          "swap": false,
+          "control": true,
+          "zoom": true
+        },
+        "outcome": "UNGROUNDED"
+      }
+    },
+    {
+      "id": "KADI-0003-P2",
+      "split": "test",
+      "mode": "absent",
+      "state": null,
+      "proof": "UNLOCATED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "reason": "No detected printed occurrence"
+      }
+    },
+    {
+      "id": "KADI-0005-P2",
+      "split": "development",
+      "mode": "absent",
+      "state": null,
+      "proof": "UNLOCATED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "reason": "No detected printed occurrence"
+      }
+    },
+    {
+      "id": "KADI-0006-P2",
+      "split": "calibration",
+      "mode": "absent",
+      "state": null,
+      "proof": "UNLOCATED",
+      "accepted": false,
+      "expected_supported": false,
+      "classification_correct": true,
+      "details": {
+        "reason": "No detected printed occurrence"
+      }
+    }
+  ],
+  "note": "Preselected tiny actual proof subset (each split and candidate class); text layer locates source, OCR sees edited pixel crops. A wrong proposal may be rejected before OCR when unlocated. Not real-world calibration."
+}

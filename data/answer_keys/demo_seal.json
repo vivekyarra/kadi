@@ -1,0 +1,12 @@
+{
+  "id": "KADI-9004",
+  "split": "test",
+  "supplier_id": 82,
+  "layout_id": 6,
+  "broken": true,
+  "valid_repack": false,
+  "break_type": "broken_seal",
+  "expected_rule": "R8",
+  "expected_status": "HOLD",
+  "removed_document_ids": []
+}

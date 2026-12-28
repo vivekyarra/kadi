@@ -1,0 +1,17 @@
+{
+  "name": "Kadi Gate • evidence capture",
+  "short_name": "Kadi",
+  "start_url": "/#gate",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f4eb",
+  "theme_color": "#173d38",
+  "icons": [
+    {
+      "src": "/web/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

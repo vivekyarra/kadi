@@ -1,0 +1,149 @@
+{
+  "id": "KADI-9005",
+  "synthetic_oracle": true,
+  "order": {
+    "product": "propylene glycol",
+    "grade": "USP",
+    "buyer": "Fictional Works 00-12"
+  },
+  "arrival": {
+    "maker": "Fictional Origin 028",
+    "product": "propylene glycol",
+    "grade": "USP",
+    "batch": "FX-028-9005",
+    "drum_number": "DRUM-9005-1",
+    "quantity": 125,
+    "unit": "kg",
+    "seal_number": "SEAL-9005-A",
+    "seal_state": "intact",
+    "date": "2026-10-08",
+    "buyer": "Fictional Works 00-12"
+  },
+  "documents": [
+    {
+      "id": "KADI-9005-COA",
+      "type": "coa",
+      "fields": {
+        "number": "C-9005",
+        "issuer": "Fictional Origin 028",
+        "original_maker": "Fictional Origin 028",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-028-9005",
+        "made_on": "2026-09-01",
+        "expiry": "2027-09-01",
+        "deg": "0.02",
+        "eg": "0.03",
+        "testing_lab": "Fictional Origin 028",
+        "signatory": "Synthetic Analyst"
+      }
+    },
+    {
+      "id": "KADI-9005-I1",
+      "type": "invoice",
+      "fields": {
+        "number": "KADI-9005-I1",
+        "date": "2026-10-01",
+        "seller": "Fictional Origin 028",
+        "buyer": "Fictional Works 00-12",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-028-9005",
+        "quantity": 125,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "SEAL-9005-A"
+      }
+    },
+    {
+      "id": "KADI-9005-D1",
+      "type": "delivery_note",
+      "fields": {
+        "number": "KADI-9005-I1",
+        "date": "2026-10-01",
+        "seller": "Fictional Origin 028",
+        "buyer": "Fictional Works 00-12",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-028-9005",
+        "quantity": 125,
+        "unit": "kg",
+        "containers": 1,
+        "seal_number": "SEAL-9005-A"
+      }
+    },
+    {
+      "id": "KADI-9005-L1",
+      "type": "licence",
+      "fields": {
+        "holder": "Fictional Origin 028",
+        "number": "FICTIONAL-L-028-1",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2027-12-31",
+        "address": "Fictional industrial campus",
+        "permitted_activity": "manufacture,sale,receipt"
+      }
+    },
+    {
+      "id": "KADI-9005-L3",
+      "type": "licence",
+      "fields": {
+        "holder": "Fictional Works 00-12",
+        "number": "FICTIONAL-L-028-3",
+        "type": "drug",
+        "valid_from": "2025-01-01",
+        "valid_to": "2027-12-31",
+        "address": "Fictional industrial campus",
+        "permitted_activity": "manufacture,receipt"
+      }
+    },
+    {
+      "id": "KADI-9005-LABEL",
+      "type": "label",
+      "fields": {
+        "maker": "Fictional Origin 028",
+        "product": "propylene glycol",
+        "grade": "USP",
+        "batch": "FX-028-9005",
+        "drum_number": "DRUM-9005-1",
+        "net_weight": 125,
+        "quantity": 125,
+        "unit": "kg",
+        "seal_number": "SEAL-9005-A",
+        "seal_state": "intact"
+      }
+    },
+    {
+      "id": "KADI-9005-SEAL",
+      "type": "seal",
+      "fields": {
+        "seal_number": "SEAL-9005-A",
+        "seal_state": "intact",
+        "drum_number": "DRUM-9005-1",
+        "batch": "FX-028-9005"
+      }
+    },
+    {
+      "id": "KADI-9005-LAB",
+      "type": "lab_report",
+      "fields": {
+        "lab": "Fictional Lab",
+        "sample_number": "SAMP-9005",
+        "drum_number": "OTHER-DRUM",
+        "method": "Illustrative LC",
+        "deg": "0.03",
+        "eg": "0.02",
+        "date": "2026-10-10"
+      }
+    }
+  ],
+  "split": "development",
+  "supplier_id": 28,
+  "layout_id": 0,
+  "sample": {
+    "sample_number": "SAMP-9005",
+    "drum_number": "DRUM-9005-1",
+    "date": "2026-10-09"
+  }
+}
